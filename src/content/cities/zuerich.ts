@@ -1,4 +1,5 @@
 import type { City } from "../types";
+import { fromPrice, packagePrice } from "../pricing";
 
 export const zuerich: City = {
   key: "zuerich",
@@ -14,7 +15,7 @@ export const zuerich: City = {
       meta: {
         title: "Webdesign Zürich für KMU: Webseite erstellen",
         description:
-          "Webdesign für Zürcher KMU: Webseiten, Onlineshops und SEO mit direktem Kontakt und ohne Grossagentur-Overhead. Kostenlose Erstberatung bei Webnova.",
+          `Webdesign für Zürcher KMU: Webseiten ${fromPrice("de", packagePrice("starter"))}, Onlineshops und SEO mit direktem Kontakt und ohne Grossagentur-Overhead. Kostenlose Erstberatung.`,
       },
       h1: "Webdesign Zürich: persönliche Webagentur für KMU",
       lead:

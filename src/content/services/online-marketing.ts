@@ -99,7 +99,7 @@ export const onlineMarketing: Service = {
       slug: "marketing-digital",
       navLabel: "Marketing digital",
       meta: {
-        title: "Marketing digital & Google Ads",
+        title: "Agence marketing digital PME : Google Ads & réseaux",
         description:
           "Google Ads et publicité sur les réseaux sociaux pour générer des demandes mesurables. Marketing digital pour PME suisses. Premier conseil gratuit.",
       },

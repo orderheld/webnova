@@ -11,9 +11,9 @@ export const websiteKmu: Service = {
       slug: "website-fuer-kmu",
       navLabel: "Website für KMU",
       meta: {
-        title: "Website für KMU: professionell und sichtbar",
+        title: `Homepage für KMU erstellen lassen: ab ${prices.starter}`,
         description:
-          "Website für KMU in der Schweiz: klar, schnell, bei Google sichtbar und einfach zu pflegen. Ein Ansprechpartner, Deutsch und Französisch. Jetzt anfragen.",
+          "Website für Schweizer KMU: klar, schnell, bei Google sichtbar und einfach zu pflegen. Feste Preise pro Paket, ein Ansprechpartner, Deutsch und Französisch.",
       },
       eyebrow: "Website für KMU",
       h1: "Website für KMU: professionell, sichtbar und einfach zu pflegen",

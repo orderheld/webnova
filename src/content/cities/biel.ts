@@ -1,5 +1,5 @@
 import type { City } from "../types";
-import { packageSummary } from "../pricing";
+import { fromPrice, packagePrice, packageSummary } from "../pricing";
 
 export const biel: City = {
   key: "biel",
@@ -15,7 +15,7 @@ export const biel: City = {
       meta: {
         title: "Webagentur Biel/Bienne: Webdesign & Webseiten",
         description:
-          "Webdesign in Biel/Bienne: zweisprachige Webseiten, Onlineshops und SEO für KMU aus Biel und dem Seeland. Jetzt kostenlose Erstberatung anfragen.",
+          `Webagentur für Biel/Bienne: zweisprachige Webseiten für KMU ${fromPrice("de", packagePrice("starter"))}, Deutsch und Französisch gleichwertig, eine feste Ansprechperson. Kostenlose Erstberatung.`,
       },
       h1: "Webdesign Biel: zweisprachige Webseiten für Biel/Bienne",
       lead:
@@ -167,9 +167,9 @@ export const biel: City = {
       name: "Biel",
       slug: "seo-biel",
       meta: {
-        title: "SEO Agentur Biel/Bienne: Suchmaschinenoptimierung",
+        title: "SEO Agentur Biel/Bienne: zweisprachig gefunden",
         description:
-          "SEO in Biel/Bienne: zweisprachige Suchmaschinenoptimierung und Google Unternehmensprofil für KMU. Kostenlose Erstberatung bei Webnova.",
+          "SEO für KMU in Biel/Bienne: Webseite und Google-Profil in beiden Sprachen optimiert, ehrlich gemessen und verständlich erklärt. Feste Ansprechperson, Erstberatung kostenlos.",
       },
       h1: "SEO Biel: in beiden Sprachen bei Google gefunden werden",
       lead:

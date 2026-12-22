@@ -1,4 +1,5 @@
 import type { Locale } from "@/content/types";
+import { prices } from "@/content/pricing";
 
 const de = {
   langName: "Deutsch",
@@ -199,8 +200,8 @@ const de = {
     openInMaps: "In Google Maps öffnen",
     reviewOnGoogle: "Auf Google bewerten",
     testimonialsEyebrow: "Kundenstimmen",
-    requestMetaTitle: "Webdesign-Offerte: kostenlos und unverbindlich",
-    requestMetaDesc: "Beschreiben Sie Ihr Projekt in zwei Minuten und erhalten Sie eine persönliche, unverbindliche Offerte von Webnova.",
+    requestMetaTitle: "Website-Offerte anfragen: kostenlos & unverbindlich",
+    requestMetaDesc: `Webseite, Onlineshop oder Redesign: Projekt in zwei Minuten beschreiben und eine persönliche, unverbindliche Offerte erhalten. Pakete ab ${prices.starter}.`,
     thanksMetaTitle: "Vielen Dank",
     notFoundTitle: "Seite nicht gefunden",
     notFoundText: "Diese Seite gibt es nicht (mehr). Hier geht es weiter:",
@@ -411,7 +412,7 @@ const fr: Dict = {
     reviewOnGoogle: "Laisser un avis Google",
     testimonialsEyebrow: "Avis clients",
     requestMetaTitle: "Devis site internet gratuit et sans engagement",
-    requestMetaDesc: "Décrivez votre projet en deux minutes et recevez un devis personnel et sans engagement de Webnova.",
+    requestMetaDesc: `Site internet, boutique en ligne ou refonte : décrivez votre projet en deux minutes et recevez un devis personnel sans engagement. Formules dès ${prices.starter}.`,
     thanksMetaTitle: "Merci",
     notFoundTitle: "Page introuvable",
     notFoundText: "Cette page n'existe pas (ou plus). Voici la suite :",
