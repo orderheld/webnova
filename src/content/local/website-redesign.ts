@@ -391,9 +391,9 @@ export const redesignLocal: LocalService[] = [
         name: "Bern",
         slug: "website-redesign-bern",
         meta: {
-          title: "Website Redesign Bern: Relaunch ohne SEO-Verlust",
+          title: "Website Relaunch Bern: ohne Ranking-Verlust",
           description:
-            "Website Redesign in Bern: Wir ordnen gewachsene Webseiten neu, modernisieren das Design und sichern Rankings. Kostenlose Erstberatung anfragen.",
+            `Website-Relaunch in Bern: neues Design, klare Struktur und saubere Weiterleitungen, damit Ihre Google-Rankings bleiben. Pakete ab ${prices.starter}, Offerte nach kostenloser Erstberatung.`,
         },
         h1: "Website-Redesign Bern: gewachsene Webseiten klar neu ordnen",
         lead:

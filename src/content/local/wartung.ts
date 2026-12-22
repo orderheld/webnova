@@ -388,9 +388,9 @@ export const wartungLocal: LocalService[] = [
         name: "Bern",
         slug: "website-wartung-bern",
         meta: {
-          title: "Website Wartung Bern: direkte Betreuung für KMU",
+          title: "Website Wartung & Betreuung Bern für KMU",
           description:
-            "Website Wartung in Bern: Updates, Backups, Sicherheit und Hosting mit fester Ansprechperson. Jetzt kostenlose Erstberatung anfragen.",
+            `Website-Betreuung in Bern: Updates, Backups, Sicherheit und Hosting mit fester Ansprechperson. Für Webnova-Webseiten ab ${prices.hosting} pro Monat, monatlich kündbar.`,
         },
         h1: "Website-Wartung in Bern: zuverlässige Betreuung ohne Umwege",
         lead:
