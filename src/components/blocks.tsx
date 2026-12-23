@@ -56,15 +56,15 @@ export function PageHero({
   backdrop?: React.ReactNode;
 }) {
   return (
-    <section className="stage-night relative isolate overflow-hidden text-white">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(rgb(255_255_255/0.07)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:radial-gradient(60%_70%_at_85%_10%,#000,transparent)]" />
-      <div className="container-x pb-16 pt-8 md:pb-24 md:pt-10">
+    // Redesign 2026-12: same stage as the home hero, pulled under the floating header.
+    <section className="stage-night bg-noise relative isolate -mt-20 overflow-hidden text-white sm:-mt-[84px] lg:-mt-[88px]">
+      <div className="container-x pb-16 pt-[7.5rem] md:pb-24 md:pt-36">
         {crumbs && <Breadcrumbs items={crumbs} dark />}
         <div className={aside ? "grid items-center gap-12 lg:grid-cols-12 lg:gap-10" : ""}>
           <div className={aside ? "lg:col-span-7" : "max-w-5xl"}>
             {eyebrow && <p className="eyebrow-light mb-5 md:mb-6">{eyebrow}</p>}
             {/* The H1 is the LCP element: rendered visible on load, never faded in. */}
-            <h1 className={`display text-balance break-words hyphens-auto ${aside ? "text-[clamp(2.3rem,4.6vw,3.9rem)]" : "text-[clamp(2.3rem,5.4vw,4.6rem)]"}`}>{title}</h1>
+            <h1 className={`font-display font-semibold leading-[1.04] tracking-[-0.032em] text-balance break-words hyphens-auto ${aside ? "text-[clamp(2.3rem,4.6vw,4rem)]" : "text-[clamp(2.4rem,5.4vw,4.6rem)]"}`}>{title}</h1>
             {subline && <p className="mt-5 max-w-3xl font-display text-[clamp(1.25rem,2.1vw,1.65rem)] font-medium leading-[1.3] text-accent-light">{subline}</p>}
             {lead && <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-white/75 md:text-[18px]">{lead}</p>}
             {children && <div className="[&>*:first-child]:mt-9">{children}</div>}
@@ -241,26 +241,22 @@ export function TrustList({ locale, dark = false, className = "" }: { locale: Lo
 export function CtaBand({ locale }: { locale: Locale }) {
   const d = getDict(locale);
   return (
-    <section className="container-x pb-20 md:pb-28">
-      <div className="stage-night relative isolate overflow-hidden rounded-[2rem] px-6 py-12 text-white sm:px-10 md:px-14 md:py-16">
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(rgb(255_255_255/0.08)_1px,transparent_1px)] [background-size:20px_20px] [mask-image:radial-gradient(60%_80%_at_100%_0%,#000,transparent)]" />
-        <div className="grid items-center gap-10 md:grid-cols-12">
-          <div className="md:col-span-8">
-            <p className="kicker-light mb-5">{d.cta.badge}</p>
-            <h2 className="font-display text-[clamp(2rem,4vw,3.25rem)] font-semibold leading-[1.15] tracking-[-0.012em] text-balance">{d.cta.title}</h2>
-            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-white/75">{d.cta.text}</p>
-            <HeroCtas locale={locale} className="mt-8" />
-            <p className="mt-6 text-[13.5px] text-white/55">{d.lp.trust.join(" · ")}</p>
-          </div>
-          <div className="hidden md:col-span-4 md:block">
-            <div className="relative mx-auto aspect-[4/5] max-w-[260px] overflow-hidden rounded-3xl bg-bg-2 ring-4 ring-white/10">
-              <Image src={founder.src} alt={founder.alt[locale]} fill sizes="260px" className="object-cover object-top" />
-            </div>
-            <p className="mt-4 text-center text-[14px] text-white/70">
-              <span className="font-semibold text-white">Ferhat Demir</span> · {contactPerson[locale].role}
-            </p>
-          </div>
+    <section className="stage-night bg-noise relative isolate overflow-hidden py-20 text-white md:py-28">
+      <div className="container-x grid items-center gap-12 md:grid-cols-12">
+        <div className="md:col-span-8">
+          <p className="eyebrow-light mb-5">{d.cta.badge}</p>
+          <h2 className="h-section">{d.cta.title}</h2>
+          <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/75">{d.cta.text}</p>
+          <HeroCtas locale={locale} note className="mt-9" />
         </div>
+        <figure className="hidden md:col-span-4 md:block">
+          <div className="relative mx-auto aspect-[4/5] max-w-[280px] overflow-hidden rounded-[1.25rem] bg-bg-2">
+            <Image src={founder.src} alt={founder.alt[locale]} fill sizes="280px" className="object-cover object-top" />
+          </div>
+          <figcaption className="mt-4 text-center text-[14px] text-white/70">
+            <span className="font-semibold text-white">Ferhat Demir</span> · {contactPerson[locale].role}
+          </figcaption>
+        </figure>
       </div>
     </section>
   );
@@ -294,11 +290,11 @@ export function CtaCard({ locale, title, text }: { locale: Locale; title: string
 /** Feature cards with a number tile. `reveal` is kept for compatibility. */
 export function FeatureGrid({ items }: { items: { title: string; text: string }[]; reveal?: boolean }) {
   return (
-    <ol className={`grid gap-4 sm:grid-cols-2 ${items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+    <ol className={`grid gap-x-8 gap-y-10 sm:grid-cols-2 ${items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
       {items.map((f, i) => (
-        <li key={i} className="card-soft reveal p-6 hover:-translate-y-0.5 hover:shadow-card">
+        <li key={i} className="reveal border-t border-ink/15 pt-6 pr-2">
           <span className="num-tile">{String(i + 1).padStart(2, "0")}</span>
-          <h3 className="mt-5 font-display text-[19px] font-semibold leading-[1.3]">{f.title}</h3>
+          <h3 className="mt-3 font-display text-[19px] font-semibold leading-[1.3] tracking-[-0.01em]">{f.title}</h3>
           <p className="mt-2.5 text-[15px] leading-relaxed text-ink-soft">{f.text}</p>
         </li>
       ))}
@@ -306,7 +302,7 @@ export function FeatureGrid({ items }: { items: { title: string; text: string }[
   );
 }
 
-/** Link card: optional icon tile, meta line, title, text and an arrow. */
+/** Editorial link entry: hairline on top, optional icon, meta line, title, text and an arrow. No card box. */
 export function CardLink({
   href,
   title,
@@ -321,14 +317,14 @@ export function CardLink({
   meta?: string;
 }) {
   return (
-    <Link href={href} className="card-soft card-hover group flex h-full flex-col p-6">
+    <Link href={href} className="group flex h-full flex-col border-t border-ink/15 pt-6">
       {icon && (
-        <span className="mb-5 grid h-10 w-10 place-items-center rounded-xl bg-bright-soft text-accent transition-colors group-hover:bg-accent group-hover:text-white">
+        <span className="mb-4 text-bright transition-colors group-hover:text-accent">
           <Icon name={icon} className="h-5 w-5" />
         </span>
       )}
       {meta && <p className="meta mb-3">{meta}</p>}
-      <h3 className="font-display text-[19px] font-semibold leading-[1.3] transition-colors group-hover:text-accent">{title}</h3>
+      <h3 className="font-display text-[19px] font-semibold leading-[1.3] tracking-[-0.01em] transition-colors group-hover:text-accent">{title}</h3>
       {text && <p className="mt-2.5 line-clamp-4 text-[15px] leading-relaxed text-ink-soft">{text}</p>}
       <span className="mt-auto flex items-center gap-2 pt-5 text-[14.5px] font-semibold text-bright transition-colors group-hover:text-accent">
         <span className="h-px w-6 bg-current transition-all duration-300 group-hover:w-10" />
@@ -339,8 +335,8 @@ export function CardLink({
 }
 
 const ctaText = {
-  de: { call: "Kostenloses Erstgespräch", note: "Kostenlos & unverbindlich · Antwort innert 1 Arbeitstag" },
-  fr: { call: "Premier entretien gratuit", note: "Gratuit et sans engagement · réponse sous 1 jour ouvrable" },
+  de: { call: "Anrufen", note: `Erstgespräch kostenlos · Antwort innert eines Arbeitstages · ${site.phone}` },
+  fr: { call: "Appeler", note: `Premier entretien gratuit · réponse sous un jour ouvrable · ${site.phone}` },
 };
 
 /** The one consistent pair of next steps: "Projekt anfragen" (form) and the free first call (phone). */
@@ -352,6 +348,9 @@ export function HeroCtas({ locale, dark = true, note = false, className = "" }: 
       <div className="flex flex-wrap gap-3">
         <ButtonLink href={href(locale, "request")} variant={dark ? "accent" : "primary"}>
           {d.nav.cta}
+        </ButtonLink>
+        <ButtonLink href={whatsappLink(locale)} variant={dark ? "ghostLight" : "ghost"} arrow={false} icon="chat">
+          WhatsApp
         </ButtonLink>
         <ButtonLink href={site.phoneHref} variant={dark ? "ghostLight" : "ghost"} arrow={false} icon="phone">
           {t.call}

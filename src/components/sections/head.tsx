@@ -21,7 +21,7 @@ export function SectionHead({
 }) {
   return (
     <div className="mb-12 md:mb-14">
-      <p className={`${dark ? "kicker-light" : "kicker"} mb-5`}>{eyebrow}</p>
+      <p className={`${dark ? "eyebrow-light" : "eyebrow"} mb-5`}>{eyebrow}</p>
       <div className="grid gap-6 md:grid-cols-12 md:items-end md:gap-10">
         <h2 id={id} className={`h-section md:col-span-7 ${lead || action ? "" : "md:col-span-10"}`}>
           {title}

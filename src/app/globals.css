@@ -217,12 +217,15 @@
 }
 
 @utility h-section {
-  @apply font-display text-[clamp(2rem,4vw,3.25rem)] font-semibold tracking-[-0.012em] leading-[1.16] text-balance;
+  @apply font-display font-semibold text-balance;
+  font-size: clamp(2rem, 4.2vw, 3.6rem);
+  line-height: 1.07;
+  letter-spacing: -0.03em;
 }
 
 /* Smaller editorial heading for blocks inside a section. */
 @utility h-block {
-  @apply font-display text-[clamp(1.45rem,2.3vw,1.9rem)] font-semibold tracking-[-0.01em] leading-[1.25];
+  @apply font-display text-[clamp(1.45rem,2.3vw,1.9rem)] font-semibold tracking-[-0.02em] leading-[1.2];
 }
 
 /* Home and page hero stage: deep night into Schieferblau with one soft light from the top right. */
@@ -298,40 +301,28 @@
 /* Section label: small caps in Schieferblau with a short accent bar in front. */
 @utility kicker {
   @apply flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.14em] text-bright;
-  &::before {
-    content: "";
-    width: 1.5rem;
-    height: 2px;
-    border-radius: 2px;
-    background: linear-gradient(90deg, var(--color-accent), var(--color-bright));
-  }
 }
 
 /* The section label on dark sections. */
 @utility kicker-light {
   @apply flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.14em] text-accent-light;
-  &::before {
-    content: "";
-    width: 1.5rem;
-    height: 2px;
-    border-radius: 2px;
-    background: linear-gradient(90deg, #ffffff, var(--color-accent-light));
-  }
 }
 
 /* Soft Schieferblau-tinted card on light sections. */
+/* Redesign 2026-12: flat surface with a hairline, no drop shadow. */
 @utility card-soft {
-  @apply rounded-2xl bg-white ring-1 ring-line shadow-xs transition-[transform,box-shadow] duration-300 ease-out-soft;
+  @apply rounded-xl bg-white ring-1 ring-line transition-[transform,box-shadow] duration-300 ease-out-soft;
 }
 
 /* Glass card on dark sections. */
 @utility card-glass {
-  @apply rounded-2xl bg-white/[0.06] ring-1 ring-inset ring-white/10;
+  @apply rounded-xl bg-white/[0.04] ring-1 ring-inset ring-white/10;
 }
 
 /* Number tile for steps and features. */
+/* Redesign 2026-12: the step number as type, no box. */
 @utility num-tile {
-  @apply grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-accent font-display text-[14px] font-semibold tabular-nums text-white shadow-[0_8px_16px_-8px_rgb(36_64_90/0.6)];
+  @apply block font-display text-[15px] font-semibold tabular-nums text-bright;
 }
 
 /* Meta line: small muted text, parts separated with " · ". */
@@ -375,13 +366,14 @@
 }
 
 /* Icon tile on light backgrounds: bright-blue icon on its pale tint. */
+/* Redesign 2026-12: icons stand on their own, no coloured box behind them. */
 @utility icon-tile {
-  @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-bright-soft text-bright;
+  @apply grid h-6 w-6 shrink-0 place-items-center text-bright;
 }
 
 /* Icon tile on dark sections. */
 @utility icon-tile-dark {
-  @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/[0.08] text-accent-light ring-1 ring-inset ring-white/10;
+  @apply grid h-6 w-6 shrink-0 place-items-center text-accent-light;
 }
 
 /* Text link with arrow on light backgrounds. */

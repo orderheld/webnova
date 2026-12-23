@@ -178,10 +178,10 @@ export function LandingPage({ locale, lpKey }: { locale: Locale; lpKey: string }
 
       <section className="container-x section-y">
         <h2 className="h-section reveal mb-12">{c.benefitsTitle}</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
           {c.benefits.map((b) => (
-            <div key={b.title} className="card reveal p-7">
-              <span className="icon-tile mb-7">
+            <div key={b.title} className="reveal border-t border-ink/15 pt-6">
+              <span className="icon-tile mb-5">
                 <Icon name={b.icon} />
               </span>
               <h3 className="font-display text-[20px] font-semibold tracking-[-0.01em]">{b.title}</h3>

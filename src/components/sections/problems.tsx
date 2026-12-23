@@ -44,28 +44,25 @@ export function ProblemsSection({
         }
       />
       {points?.length ? (
-        <ol className={`grid gap-4 sm:grid-cols-2 ${points.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
-          {points.map((p) => (
-            <li key={p.title} className="card-soft reveal p-6">
-              <span className="grid h-10 w-10 place-items-center rounded-xl bg-bright-soft text-accent">
-                <Icon name="bolt" className="h-5 w-5" />
-              </span>
-              <h3 className="mt-5 font-display text-[19px] font-semibold leading-[1.3]">{p.title}</h3>
-              <p className="mt-2.5 text-[15px] leading-relaxed text-ink-soft">{p.text}</p>
+        <ol className="grid border-t border-ink/15 sm:grid-cols-2 sm:gap-x-10">
+          {points.map((p, n) => (
+            <li key={p.title} className="reveal grid grid-cols-[2.5rem_1fr] gap-x-4 border-b border-ink/10 py-7">
+              <span className="pt-1 font-display text-[15px] font-semibold tabular-nums text-bright">{String(n + 1).padStart(2, "0")}</span>
+              <div>
+                <h3 className="font-display text-[19px] font-semibold leading-[1.3] tracking-[-0.01em]">{p.title}</h3>
+                <p className="mt-2.5 text-[15px] leading-relaxed text-ink-soft">{p.text}</p>
+              </div>
             </li>
           ))}
         </ol>
       ) : (
-        <ul className={`grid gap-4 sm:grid-cols-2 ${list.length === 2 || list.length === 4 ? "" : "lg:grid-cols-3"}`}>
+        <ul className="border-t border-ink/15">
           {list.map((p) => (
-            <li key={p.key}>
-              <Link href={href(locale, `problem:${p.key}`)} className="card-soft card-hover group flex h-full flex-col p-6">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-bright-soft text-accent transition-colors group-hover:bg-accent group-hover:text-white">
-                  <Icon name={p.icon} className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 font-display text-[19px] font-semibold leading-[1.3] transition-colors group-hover:text-accent">{p.content[locale].navLabel}</h3>
-                <p className="mt-2.5 text-[15px] leading-relaxed text-ink-soft">{p.content[locale].h1}</p>
-                <span className="mt-auto flex items-center gap-2 pt-5 text-[14px] font-semibold text-bright">
+            <li key={p.key} className="border-b border-ink/10">
+              <Link href={href(locale, `problem:${p.key}`)} className="group grid gap-2 py-6 md:grid-cols-12 md:items-baseline md:gap-8">
+                <h3 className="font-display text-[19px] font-semibold leading-[1.3] tracking-[-0.01em] transition-colors group-hover:text-accent md:col-span-4">{p.content[locale].navLabel}</h3>
+                <p className="text-[15px] leading-relaxed text-ink-soft md:col-span-5">{p.content[locale].h1}</p>
+                <span className="flex items-center gap-2 text-[14px] font-semibold text-bright md:col-span-3 md:justify-end">
                   {p.content[locale].solutionTitle}
                   <Icon name="arrow" className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
                 </span>

@@ -112,7 +112,7 @@ export function GuidesPage({ locale }: { locale: Locale }) {
       />
       <section className="container-x pb-24 pt-16 md:pt-24">
         <h2 className="sr-only">{locale === "de" ? "Alle Ratgeber" : "Tous les conseils"}</h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
           {guides.map((g) => (
             <CardLink
               key={g.key}
@@ -280,7 +280,7 @@ export function GuidePage({ locale, guideKey }: { locale: Locale; guideKey: stri
       {related.length > 0 && (
         <section className="container-x pb-20">
           <h2 className="h-section mb-10">{d.common.related}</h2>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {related.map((s) => (
               <CardLink
                 key={s.key}
@@ -295,7 +295,7 @@ export function GuidePage({ locale, guideKey }: { locale: Locale; guideKey: stri
       )}
       <section className="container-x pb-20">
         <h2 className="h-section mb-10">{locale === "de" ? "Weitere Ratgeber" : "Autres conseils"}</h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
           {more.map((x) => (
             <CardLink
               key={x.key}

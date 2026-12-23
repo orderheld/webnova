@@ -153,10 +153,10 @@ const de = {
     back: "Zur Startseite",
   },
   pages: {
-    referencesH1: "Projekte, auf die wir stolz sind.",
+    referencesH1: "Projekte für Schweizer KMU. Alle live.",
     referencesLead: "Webseiten, Plattformen und Admin-Tools für Unternehmen aus der Schweiz. Jedes Projekt mit einem Ziel: mehr Anfragen, mehr Bestellungen, weniger Aufwand.",
     referencesMetaTitle: "Referenzen: Webseiten und Projekte von Webnova",
-    referencesMetaDesc: "Projekte von Webnova: GYAN Hair Salon, Dersut, AVA Catering und orderheld. Webseiten, Online-Buchung, Onlineshop und Bestellplattform aus der Schweiz.",
+    referencesMetaDesc: "Projekte von Webnova: GYAN Hair Salon, Dersut, AVA Catering, ANB Treuhand, Winter Post Solothurn und orderheld. Webseiten, Online-Buchung, Onlineshop und Bestellplattform.",
     // References on request (referencesOnRequest in src/lib/site.ts): no client names anywhere.
     referencesRequestH1: "Referenzen auf Anfrage.",
     referencesRequestLead: "Unsere Projekte zeigen wir nicht öffentlich, sondern gerne persönlich. Fragen Sie uns an, und wir stellen Ihnen passende Beispiele vor, am liebsten aus Ihrer Branche.",
@@ -365,10 +365,10 @@ const fr: Dict = {
     back: "Retour à l'accueil",
   },
   pages: {
-    referencesH1: "Des projets dont nous sommes fiers.",
+    referencesH1: "Des projets pour des PME suisses. Tous en ligne.",
     referencesLead: "Sites web, plateformes et outils d'administration pour des entreprises suisses. Chaque projet avec un objectif : plus de demandes, plus de commandes et moins de travail.",
     referencesMetaTitle: "Références : sites internet et projets de Webnova",
-    referencesMetaDesc: "Projets de Webnova : GYAN Hair Salon, Dersut, AVA Catering et orderheld. Sites internet, réservation en ligne, boutique et plateforme de commande en Suisse.",
+    referencesMetaDesc: "Projets de Webnova : GYAN Hair Salon, Dersut, AVA Catering, ANB Treuhand, Winter Post Soleure et orderheld. Sites, réservation en ligne, boutique et plateforme de commande.",
     referencesRequestH1: "Références sur demande.",
     referencesRequestLead: "Nous ne publions pas nos projets, mais nous vous les présentons volontiers. Contactez-nous et nous vous montrerons des exemples adaptés, idéalement dans votre secteur.",
     referencesRequestCta: "Demander des références",

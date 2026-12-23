@@ -254,7 +254,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
               <li
                 key={p.id}
                 id={p.id}
-                className={`relative flex scroll-mt-28 flex-col rounded-3xl p-6 sm:p-7 lg:row-span-6 lg:grid lg:grid-rows-subgrid lg:gap-y-0 ${
+                className={`relative flex scroll-mt-28 flex-col rounded-2xl p-6 sm:p-7 lg:row-span-6 lg:grid lg:grid-rows-subgrid lg:gap-y-0 ${
                   rec ? "stage-night text-white shadow-lift ring-1 ring-night" : "bg-white shadow-xs ring-1 ring-line"
                 }`}
               >
@@ -288,7 +288,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
           })}
         </ol>
         {demo && (
-          <div id="demo" className="mt-5 grid scroll-mt-28 gap-6 rounded-3xl bg-bright-soft p-6 ring-1 ring-line sm:p-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)_auto] lg:items-center lg:gap-10">
+          <div id="demo" className="mt-5 grid scroll-mt-28 gap-6 rounded-2xl bg-bright-soft p-6 ring-1 ring-line sm:p-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)_auto] lg:items-center lg:gap-10">
             <div>
               <h3 className="font-display text-[22px] font-semibold tracking-[-0.01em]">{demo.name[locale]}</h3>
               <p className="mt-2 text-[14.5px] leading-relaxed text-ink-soft">{demo.forWhom[locale]}</p>
@@ -321,7 +321,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
           <SectionHead id="laufend-title" eyebrow={t.runningEyebrow} title={t.runningTitle} lead={t.runningLead} />
           <ul className="grid gap-5 md:grid-cols-3">
             {careTiers.map((c) => (
-              <li key={c.id} className="flex flex-col rounded-3xl bg-white p-6 shadow-xs ring-1 ring-line sm:p-7">
+              <li key={c.id} className="flex flex-col rounded-2xl bg-white p-6 ring-1 ring-line sm:p-7">
                 <h3 className="font-display text-[20px] font-semibold tracking-[-0.01em]">{c.name[locale]}</h3>
                 <p className="mt-4 flex flex-wrap items-baseline gap-x-2">
                   <span className="font-display text-[34px] font-semibold leading-none tracking-[-0.02em] tabular-nums">{chf(c.price)}</span>{" "}

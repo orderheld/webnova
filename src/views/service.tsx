@@ -60,7 +60,7 @@ export function ServicesPage({ locale }: { locale: Locale }) {
         return (
           <section key={g.key} className={`container-x pb-20 ${gi === 0 ? "pt-16 md:pt-24" : ""}`}>
             <h2 className="eyebrow mb-6">{g.label}</h2>
-            <div className={`grid gap-4 sm:grid-cols-2 ${cards.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+            <div className={`grid gap-x-10 gap-y-12 sm:grid-cols-2 ${cards.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
               {cards.map((it) => (
                 <CardLink key={it.href} href={it.href} icon={it.icon} title={it.label} text={it.text} />
               ))}
@@ -68,11 +68,9 @@ export function ServicesPage({ locale }: { locale: Locale }) {
             {check && (
               <Link
                 href={check.href}
-                className="group mt-4 flex items-center gap-4 rounded-2xl bg-bright-soft p-5 ring-1 ring-inset ring-line transition-colors hover:ring-accent/30 sm:px-6"
+                className="group mt-10 flex items-center gap-4 border-y border-ink/15 py-5"
               >
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white text-accent">
-                  <Icon name={check.icon} className="h-5 w-5" />
-                </span>
+                <Icon name={check.icon} className="h-5 w-5 shrink-0 text-bright" />
                 <span className="flex-1">
                   <span className="block font-display text-[17px] font-semibold transition-colors group-hover:text-accent">{check.label}</span>
                   {check.text && <span className="mt-0.5 block text-[14.5px] leading-relaxed text-ink-soft">{check.text}</span>}
@@ -221,7 +219,7 @@ export function ServicePage({ locale, serviceKey }: { locale: Locale; serviceKey
       {serviceGuides.length > 0 && (
         <section className="container-x pb-20 pt-20 md:pt-28">
           <SectionHead eyebrow={d.nav.guides} title={locale === "de" ? "Passende Ratgeber" : "Conseils utiles"} />
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {serviceGuides.map((g) => (
               <CardLink key={g.key} href={href(locale, `guide:${g.key}`)} meta={`${g.readingMinutes} ${d.common.minutes}`} title={g.content[locale].h1} text={g.content[locale].lead} />
             ))}

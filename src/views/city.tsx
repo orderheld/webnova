@@ -64,7 +64,7 @@ export function RegionsPage({ locale }: { locale: Locale }) {
           <h2 className="eyebrow mb-6">
             {g.label}
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {g.items.map((c) => (
               <CardLink
                 key={c.key}
@@ -83,7 +83,7 @@ export function RegionsPage({ locale }: { locale: Locale }) {
           {cities
             .filter((c) => c.priority === "A")
             .map((c) => (
-              <div key={c.key} className="card p-6">
+              <div key={c.key} className="border-t border-ink/15 pt-6">
                 <h3 className="mb-4 font-display text-[20px] font-semibold tracking-tight">{c.content[locale].name}</h3>
                 <div className="flex flex-wrap gap-2">
                   {cityServiceLinks(locale, c.key).map((l) => (
@@ -268,9 +268,9 @@ export function CityPage({
       {quotes.length > 0 && (
         <section className="container-x py-16">
           <p className="eyebrow mb-8">{d.pages.testimonialsEyebrow}</p>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {quotes.map((q) => (
-              <figure key={q.name} className="card p-8">
+              <figure key={q.name} className="border-t border-ink/15 pt-6">
                 <blockquote className="text-[17px] leading-relaxed">{locale === "fr" ? `«\u00a0${q.quote}\u00a0»` : `«${q.quote}»`}</blockquote>
                 <figcaption className="mt-6 text-[14px] text-muted">
                   <span className="font-semibold text-ink">{q.name}</span>
@@ -318,7 +318,7 @@ export function CityPage({
       {cityGuides.length > 0 && (
         <section className="container-x pb-20 pt-20 md:pt-28">
           <SectionHead eyebrow={d.nav.guides} title={locale === "de" ? "Ratgeber für KMU" : "Conseils pour PME"} />
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {cityGuides.map((g) => (
               <CardLink key={g.key} href={href(locale, `guide:${g.key}`)} meta={`${g.readingMinutes} ${d.common.minutes}`} title={g.content[locale].h1} />
             ))}
