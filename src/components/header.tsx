@@ -40,7 +40,6 @@ export interface NavData {
   cta: { label: string; href: string };
   menuLabel: string;
   closeLabel: string;
-  phone: { label: string; href: string };
   whatsappHref: string;
   email: string;
   /** maps every localized path to its counterpart in the other language */
@@ -180,8 +179,8 @@ export function Header({ nav, logo, logoLight, tone = "dark" }: { nav: NavData; 
                   <Icon name="arrow" className="h-4 w-4" />
                 </Link>
                 <span className="flex items-center gap-2 text-[14px] text-ink-soft">
-                  <a href={nav.phone.href} className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 transition-colors hover:bg-white hover:text-accent">
-                    <Icon name="phone" className="h-4 w-4 text-bright" /> {nav.phone.label}
+                  <a href={nav.whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 transition-colors hover:bg-white hover:text-accent">
+                    <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
                   </a>
                   <a href={`mailto:${nav.email}`} className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 transition-colors hover:bg-white hover:text-accent">
                     <Icon name="mail" className="h-4 w-4 text-bright" /> {nav.email}
@@ -286,13 +285,15 @@ export function Header({ nav, logo, logoLight, tone = "dark" }: { nav: NavData; 
                 ),
               )}
             </div>
-            {/* Phone only in the reduced landing-page header: next to the full navigation it no longer fits the bar. */}
+            {/* WhatsApp only in the reduced landing-page header: next to the full navigation it no longer fits the bar. */}
             <a
-              href={nav.phone.href}
+              href={nav.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className={`${minimal ? "hidden sm:flex" : "hidden"} items-center gap-2 whitespace-nowrap px-3 py-2 text-[14px] transition-colors ${dk ? "text-white/75 hover:text-white" : "text-ink-soft hover:text-accent"}`}
             >
-              <Icon name="phone" className="h-4 w-4 text-bright" />
-              {nav.phone.label}
+              <Icon name="chat" className="h-4 w-4 text-bright" />
+              WhatsApp
             </a>
             <Link
               href={minimal ? "#formular" : nav.cta.href}
@@ -406,9 +407,9 @@ export function Header({ nav, logo, logoLight, tone = "dark" }: { nav: NavData; 
               </nav>
 
               <div className="animate-menu-item mt-6 grid gap-2 rounded-3xl bg-bg-2 p-3" style={{ animationDelay: `${80 + overlayLinks.length * 35}ms` }}>
-                <a href={nav.phone.href} className="flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-[15.5px] font-medium shadow-xs ring-1 ring-line">
-                  <Icon name="phone" className="h-5 w-5 text-bright" />
-                  {nav.phone.label}
+                <a href={nav.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-[15.5px] font-medium shadow-xs ring-1 ring-line">
+                  <Icon name="chat" className="h-5 w-5 text-bright" />
+                  WhatsApp
                 </a>
                 <a href={`mailto:${nav.email}`} className="flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-[15.5px] font-medium shadow-xs ring-1 ring-line">
                   <Icon name="mail" className="h-5 w-5 text-bright" />
@@ -442,7 +443,7 @@ export function Header({ nav, logo, logoLight, tone = "dark" }: { nav: NavData; 
         </div>
       )}
 
-      {/* Mobile action bar: call, the request and WhatsApp, always one tap away. */}
+      {/* Mobile action bar: the request and WhatsApp, always one tap away. */}
       {showBar && (
         <div
           className={`fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/95 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pt-2.5 backdrop-blur-xl transition-transform duration-300 lg:hidden ${
@@ -451,14 +452,6 @@ export function Header({ nav, logo, logoLight, tone = "dark" }: { nav: NavData; 
           aria-hidden={!barShown}
         >
           <div className="mx-auto flex max-w-md items-center gap-2">
-            <a
-              href={nav.phone.href}
-              tabIndex={barShown ? 0 : -1}
-              aria-label={de ? "Anrufen" : "Appeler"}
-              className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-line text-accent"
-            >
-              <Icon name="phone" className="h-5 w-5" />
-            </a>
             <Link
               href={nav.cta.href}
               tabIndex={barShown ? 0 : -1}

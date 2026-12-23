@@ -79,7 +79,7 @@ export default function GlobalNotFound() {
           <div className="container-x flex flex-col gap-4 py-8 text-[14px] text-white/75 sm:flex-row sm:items-center sm:justify-between">
             <Logo className="h-7" />
             <div className="flex flex-wrap gap-x-6 gap-y-2">
-              <a href={site.phoneHref} className="hover:text-white">{site.phone}</a>
+              <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-white">WhatsApp</a>
               <a href={`mailto:${site.email}`} className="hover:text-white">{site.email}</a>
             </div>
           </div>

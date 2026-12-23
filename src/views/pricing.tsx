@@ -72,7 +72,7 @@ export const pricingText = {
     stepsTitle: "So entsteht Ihr Preis",
     stepsLead: "Sie wissen vor dem Start, was Ihre Webseite kostet, und entscheiden erst dann.",
     steps: [
-      { title: "Kostenloses Erstgespräch", text: "Wir klären Ziel, Umfang und Budget. Am Telefon, per Videocall oder bei Ihnen vor Ort." },
+      { title: "Kostenloses Erstgespräch", text: "Wir klären Ziel, Umfang und Budget. Per Videocall, WhatsApp oder bei Ihnen vor Ort." },
       { title: "Schriftliche Offerte", text: `Sie erhalten eine Offerte mit allen Positionen. Auf Wunsch sehen Sie vorher Ihre Startseite als Design-Demo für ${prices.demo}.` },
       { title: "Start mit Ihrem OK", text: "Wir beginnen erst, wenn Sie der Offerte zugestimmt haben." },
     ],
@@ -147,7 +147,7 @@ export const pricingText = {
     stepsTitle: "Comment se forme votre prix",
     stepsLead: "Vous savez avant le début ce que coûte votre site, et vous décidez ensuite.",
     steps: [
-      { title: "Premier entretien gratuit", text: "Nous clarifions objectif, ampleur et budget. Par téléphone, en visioconférence ou chez vous." },
+      { title: "Premier entretien gratuit", text: "Nous clarifions objectif, ampleur et budget. En visioconférence, par WhatsApp ou chez vous." },
       { title: "Devis écrit", text: `Vous recevez un devis avec tous les postes. Si vous le souhaitez, vous voyez d'abord votre page d'accueil en démo design pour ${prices.demo}.` },
       { title: "Début avec votre accord", text: "Nous ne commençons qu'une fois le devis accepté." },
     ],

@@ -68,7 +68,7 @@ export const bern: City = {
         },
         {
           q: "Treffen Sie Kunden in Bern vor Ort?",
-          a: "Ja. Für das Erstgespräch, Workshops oder Fotos kommen wir gerne nach Bern. Zwischenbesprechungen führen wir je nach Wunsch per Videocall oder Telefon.",
+          a: "Ja. Für das Erstgespräch, Workshops oder Fotos kommen wir gerne nach Bern. Zwischenbesprechungen führen wir je nach Wunsch per Videocall oder WhatsApp.",
         },
         {
           q: "Können Sie barrierearme Webseiten umsetzen?",
@@ -148,7 +148,7 @@ export const bern: City = {
         },
         {
           q: "Venez-vous à Berne pour les réunions ?",
-          a: "Oui, pour le premier entretien, les ateliers ou les photos, nous venons volontiers. Les points intermédiaires se font par visioconférence ou par téléphone, selon votre préférence.",
+          a: "Oui, pour le premier entretien, les ateliers ou les photos, nous venons volontiers. Les points intermédiaires se font par visioconférence ou par WhatsApp, selon votre préférence.",
         },
         {
           q: "Pouvez-vous reprendre le site existant d'une organisation bernoise ?",

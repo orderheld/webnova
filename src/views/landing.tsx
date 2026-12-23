@@ -4,7 +4,7 @@ import { LeadForm } from "@/components/lead-form";
 import type { Faq, Locale } from "@/content/types";
 import { getDict } from "@/i18n/dict";
 import { href } from "@/lib/routes";
-import { site } from "@/lib/site";
+import { whatsappLink } from "@/lib/site";
 import { prices } from "@/content/pricing";
 
 interface Lp {
@@ -147,8 +147,8 @@ export function LandingPage({ locale, lpKey }: { locale: Locale; lpKey: string }
             </ul>
             <div className="mt-10 border-t border-line pt-8">
               <ContactPerson locale={locale} />
-              <a href={site.phoneHref} className="mt-5 inline-flex items-center gap-3 text-[17px] font-medium text-accent transition-colors hover:text-bright">
-                <Icon name="phone" className="h-5 w-5 text-bright" /> {site.phone}
+              <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-3 text-[17px] font-medium text-accent transition-colors hover:text-bright">
+                <Icon name="chat" className="h-5 w-5 text-bright" /> WhatsApp
               </a>
             </div>
           </div>

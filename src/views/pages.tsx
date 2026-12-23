@@ -312,9 +312,6 @@ export function RequestPage({ locale }: { locale: Locale }) {
           <div className="mt-10 hidden border-t border-line pt-8 lg:block">
             <ContactPerson locale={locale} />
             <div className="mt-5 space-y-2.5 text-[15px] text-ink-soft">
-              <a href={site.phoneHref} className="flex items-center gap-3 transition-colors hover:text-accent">
-                <Icon name="phone" className="h-4 w-4 text-bright" /> {site.phone}
-              </a>
               <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition-colors hover:text-accent">
                 <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
               </a>
@@ -329,7 +326,6 @@ export function RequestPage({ locale }: { locale: Locale }) {
           <div className="mt-8 border-t border-line pt-8 lg:hidden">
             <ContactPerson locale={locale} />
             <div className="mt-5 flex flex-wrap gap-2">
-              <ButtonLink href={site.phoneHref} variant="ghost" arrow={false} icon="phone">{site.phone}</ButtonLink>
               <ButtonLink href={whatsappLink(locale)} variant="ghost" arrow={false} icon="chat">WhatsApp</ButtonLink>
             </div>
           </div>

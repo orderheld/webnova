@@ -76,7 +76,7 @@ export const structure: Localized<StructureCopy> = {
       { icon: "users", title: "Persönlicher Ansprechpartner", text: "Ferhat Demir begleitet Ihr Projekt vom Erstgespräch bis nach dem Launch." },
       { icon: "globe", title: "Ihre Webseite im Zentrum", text: "Neue Webseite, Erneuerung und Betreuung, auf Wunsch auch auf Französisch." },
       { icon: "terminal", title: "Eigene Entwicklung", text: "Moderne Technik statt Baukasten-Vorlage, schnell und auf Ihr Ziel gebaut." },
-      { icon: "chat", title: "Direkt erreichbar", text: "Telefon, E-Mail und WhatsApp. Antwort innert eines Arbeitstages." },
+      { icon: "chat", title: "Direkt erreichbar", text: "E-Mail und WhatsApp. Antwort innert eines Arbeitstages." },
     ],
     problemsEyebrow: "Kennen Sie das?",
     problemsTitle: "Kennen Sie diese Probleme?",
@@ -111,7 +111,7 @@ export const structure: Localized<StructureCopy> = {
     stepsTitle: "Ihre nächsten Schritte",
     stepsLead: "Vom ersten Kontakt bis zum Projektstart sind es drei einfache Schritte. Keiner davon verpflichtet Sie zu etwas.",
     steps: [
-      { title: "Erstgespräch", text: "Sie erzählen uns von Ihrem Betrieb, Ihren Zielen und Ihrer heutigen Webseite. Per Telefon, Video oder vor Ort, kostenlos und unverbindlich." },
+      { title: "Erstgespräch", text: "Sie erzählen uns von Ihrem Betrieb, Ihren Zielen und Ihrer heutigen Webseite. Per Video, WhatsApp oder vor Ort, kostenlos und unverbindlich." },
       { title: "Offerte", text: "Sie erhalten eine schriftliche Offerte mit Umfang, Ablauf und Zeitplan. Klar beschrieben, ohne versteckte Kosten." },
       { title: "Umsetzung", text: "Nach Ihrer Freigabe legen wir los. Sie sehen Entwürfe früh, entscheiden mit und haben jederzeit dieselbe Ansprechperson." },
     ],
@@ -168,7 +168,7 @@ export const structure: Localized<StructureCopy> = {
       { icon: "users", title: "Un interlocuteur personnel", text: "Ferhat Demir suit votre projet du premier entretien jusqu'après la mise en ligne." },
       { icon: "globe", title: "Votre site au centre", text: "Nouveau site, refonte et suivi, sur demande aussi en allemand." },
       { icon: "terminal", title: "Développement maison", text: "Une technologie moderne plutôt qu'un modèle de constructeur, rapide et pensée pour votre objectif." },
-      { icon: "chat", title: "Joignable directement", text: "Téléphone, e-mail et WhatsApp. Réponse dans un délai d'un jour ouvrable." },
+      { icon: "chat", title: "Joignable directement", text: "E-mail et WhatsApp. Réponse dans un délai d'un jour ouvrable." },
     ],
     problemsEyebrow: "Cela vous parle ?",
     problemsTitle: "Vous reconnaissez ces problèmes ?",
@@ -203,7 +203,7 @@ export const structure: Localized<StructureCopy> = {
     stepsTitle: "Vos prochaines étapes",
     stepsLead: "Du premier contact au lancement du projet, il y a trois étapes simples. Aucune ne vous engage.",
     steps: [
-      { title: "Premier entretien", text: "Vous nous parlez de votre entreprise, de vos objectifs et de votre site actuel. Par téléphone, en visio ou sur place, gratuitement et sans engagement." },
+      { title: "Premier entretien", text: "Vous nous parlez de votre entreprise, de vos objectifs et de votre site actuel. En visio, par WhatsApp ou sur place, gratuitement et sans engagement." },
       { title: "Devis", text: "Vous recevez un devis écrit avec l'étendue, le déroulement et le calendrier. Clair, sans coûts cachés." },
       { title: "Réalisation", text: "Après votre accord, nous démarrons. Vous voyez les maquettes tôt, décidez avec nous et gardez toujours le même interlocuteur." },
     ],
@@ -308,7 +308,7 @@ function serviceFaqAll(locale: Locale, name: string, pos: boolean): FaqTemplate[
       {
         match: MEET,
         q: "Müssen wir uns persönlich treffen?",
-        a: "Nein, aber gerne. Viele Projekte laufen per Videocall, Telefon und E-Mail. Wenn Sie ein Treffen wünschen, etwa für das Erstgespräch, einen Workshop oder Fotoaufnahmen, kommen wir zu Ihnen.",
+        a: "Nein, aber gerne. Viele Projekte laufen per Videocall, WhatsApp und E-Mail. Wenn Sie ein Treffen wünschen, etwa für das Erstgespräch, einen Workshop oder Fotoaufnahmen, kommen wir zu Ihnen.",
       },
       {
         match: LANG,
@@ -318,7 +318,7 @@ function serviceFaqAll(locale: Locale, name: string, pos: boolean): FaqTemplate[
       {
         match: REPLY,
         q: "Wie schnell erhalten wir eine Antwort?",
-        a: "Innert eines Arbeitstages. Unsere Bürozeiten sind Montag bis Freitag von 8 bis 18 Uhr und Samstag von 10 bis 16 Uhr. Sie erreichen uns per Telefon, E-Mail oder WhatsApp.",
+        a: "Innert eines Arbeitstages. Unsere Bürozeiten sind Montag bis Freitag von 8 bis 18 Uhr und Samstag von 10 bis 16 Uhr. Sie erreichen uns per E-Mail oder WhatsApp.",
       },
       {
         match: SWISS,
@@ -360,7 +360,7 @@ function serviceFaqAll(locale: Locale, name: string, pos: boolean): FaqTemplate[
     {
       match: MEET,
       q: "Devons-nous nous rencontrer en personne ?",
-      a: "Non, mais volontiers. Beaucoup de projets se déroulent en visioconférence, par téléphone et par e-mail. Si vous souhaitez une rencontre, par exemple pour le premier entretien, un atelier ou des photos, nous venons chez vous.",
+      a: "Non, mais volontiers. Beaucoup de projets se déroulent en visioconférence, par WhatsApp et par e-mail. Si vous souhaitez une rencontre, par exemple pour le premier entretien, un atelier ou des photos, nous venons chez vous.",
     },
     {
       match: LANG,
@@ -370,7 +370,7 @@ function serviceFaqAll(locale: Locale, name: string, pos: boolean): FaqTemplate[
     {
       match: REPLY,
       q: "En combien de temps recevons-nous une réponse ?",
-      a: "Dans un délai d'un jour ouvrable. Nos heures d'ouverture sont du lundi au vendredi de 8 h à 18 h et le samedi de 10 h à 16 h. Vous nous joignez par téléphone, e-mail ou WhatsApp.",
+      a: "Dans un délai d'un jour ouvrable. Nos heures d'ouverture sont du lundi au vendredi de 8 h à 18 h et le samedi de 10 h à 16 h. Vous nous joignez par e-mail ou WhatsApp.",
     },
     {
       match: SWISS,
@@ -452,7 +452,7 @@ function cityFaqAll(locale: Locale, city: string, topic: string): FaqTemplate[] 
       {
         match: MEET,
         q: "Müssen wir uns persönlich treffen?",
-        a: `Nein, aber gerne. Viele Abstimmungen laufen per Videocall und Telefon. Für das Erstgespräch, einen Workshop oder Fotoaufnahmen kommen wir auf Wunsch zu Ihnen nach ${city}.`,
+        a: `Nein, aber gerne. Viele Abstimmungen laufen per Videocall und WhatsApp. Für das Erstgespräch, einen Workshop oder Fotoaufnahmen kommen wir auf Wunsch zu Ihnen nach ${city}.`,
       },
       {
         match: GOOGLE,
@@ -482,7 +482,7 @@ function cityFaqAll(locale: Locale, city: string, topic: string): FaqTemplate[] 
       {
         match: REPLY,
         q: "Wie schnell erhalten wir eine Antwort?",
-        a: "Innert eines Arbeitstages. Sie erreichen uns Montag bis Freitag von 8 bis 18 Uhr und Samstag von 10 bis 16 Uhr per Telefon, E-Mail oder WhatsApp.",
+        a: "Innert eines Arbeitstages. Sie erreichen uns Montag bis Freitag von 8 bis 18 Uhr und Samstag von 10 bis 16 Uhr per E-Mail oder WhatsApp.",
       },
       {
         match: AFTER,
@@ -500,7 +500,7 @@ function cityFaqAll(locale: Locale, city: string, topic: string): FaqTemplate[] 
     {
       match: MEET,
       q: "Devons-nous nous rencontrer en personne ?",
-      a: `Non, mais volontiers. Beaucoup d'échanges se font en visioconférence et par téléphone. Pour le premier entretien, un atelier ou des photos, nous venons volontiers à ${city}.`,
+      a: `Non, mais volontiers. Beaucoup d'échanges se font en visioconférence et par WhatsApp. Pour le premier entretien, un atelier ou des photos, nous venons volontiers à ${city}.`,
     },
     {
       match: GOOGLE,
@@ -530,7 +530,7 @@ function cityFaqAll(locale: Locale, city: string, topic: string): FaqTemplate[] 
     {
       match: REPLY,
       q: "En combien de temps recevons-nous une réponse ?",
-      a: "Dans un délai d'un jour ouvrable. Vous nous joignez du lundi au vendredi de 8 h à 18 h et le samedi de 10 h à 16 h par téléphone, e-mail ou WhatsApp.",
+      a: "Dans un délai d'un jour ouvrable. Vous nous joignez du lundi au vendredi de 8 h à 18 h et le samedi de 10 h à 16 h par e-mail ou WhatsApp.",
     },
     {
       match: AFTER,

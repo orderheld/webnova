@@ -88,7 +88,7 @@ export function GET() {
     text.de.about,
     "",
     `- E-Mail: ${site.email}`,
-    `- Telefon: ${site.phone}`,
+    `- WhatsApp (keine Anrufe): ${site.whatsappHref}`,
     `- Adresse: ${site.address.street}, ${site.address.zip} ${site.address.city}, Schweiz`,
     ...site.social.map((s) => `- ${s.name}: ${s.url}`),
     "",

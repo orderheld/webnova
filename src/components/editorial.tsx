@@ -55,11 +55,11 @@ export function PhotoSlot({
 }
 
 const cl = {
-  de: { phone: "Telefon", email: "E-Mail", address: "Adresse", whatsapp: "WhatsApp", write: "Nachricht schreiben", hours: "Bürozeiten", sunday: "Sonntag geschlossen" },
-  fr: { phone: "Téléphone", email: "E-mail", address: "Adresse", whatsapp: "WhatsApp", write: "Écrire un message", hours: "Horaires", sunday: "Fermé le dimanche" },
+  de: { email: "E-Mail", address: "Adresse", whatsapp: "WhatsApp", write: "Nachricht schreiben", hours: "Bürozeiten", sunday: "Sonntag geschlossen" },
+  fr: { email: "E-mail", address: "Adresse", whatsapp: "WhatsApp", write: "Écrire un message", hours: "Horaires", sunday: "Fermé le dimanche" },
 };
 
-/** Contact lines as a labelled list on hairlines (phone, WhatsApp, e-mail, address, office hours), then the social icons. */
+/** Contact lines as a labelled list on hairlines (WhatsApp, e-mail, address, office hours), then the social icons. */
 export function ContactList({ locale, hours = false, dark = false, className = "" }: { locale: Locale; hours?: boolean; dark?: boolean; className?: string }) {
   const t = cl[locale];
   const lines = hours ? hoursLines(locale) : [];
@@ -69,14 +69,6 @@ export function ContactList({ locale, hours = false, dark = false, className = "
   return (
     <div className={className}>
       <dl className={`border-t ${dark ? "border-white/15" : "border-line"}`}>
-        <div className={row}>
-          <dt className={lab}>{t.phone}</dt>
-          <dd>
-            <a href={site.phoneHref} className={val}>
-              {site.phone}
-            </a>
-          </dd>
-        </div>
         <div className={row}>
           <dt className={lab}>{t.whatsapp}</dt>
           <dd>

@@ -36,14 +36,14 @@ export const wartungLocal: LocalService[] = [
             h2: "Was unsere Website-Betreuung in Grenchen umfasst",
             paragraphs: [
               "Wir spielen Updates für System, Plugins und Komponenten ein, prüfen danach die wichtigsten Seiten und Formulare und erstellen regelmässig Backups. Dazu gehören die Überwachung der Erreichbarkeit, das SSL-Zertifikat und die Kontrolle der Datenschutzangaben nach nDSG. Für einen Industriebetrieb mit Produktkatalog sieht der Aufwand anders aus als für ein Coiffeurgeschäft mit Onlinebuchung, deshalb stimmen wir den Umfang auf Ihre Website ab.",
-              "Neben der Technik übernehmen wir kleine inhaltliche Anpassungen: eine neue Stelle in der Produktion, geänderte Feiertagsöffnungszeiten, ein aktualisiertes Zertifikat oder Fotos einer neuen Maschine. Sie senden uns Ihre Wünsche per E-Mail oder Telefon, wir setzen sie um. Auf Wunsch kümmern wir uns auch um Hosting, Domain und E-Mail-Konten, sodass Sie für alles rund um Ihre Website eine einzige Anlaufstelle in Grenchen haben.",
+              "Neben der Technik übernehmen wir kleine inhaltliche Anpassungen: eine neue Stelle in der Produktion, geänderte Feiertagsöffnungszeiten, ein aktualisiertes Zertifikat oder Fotos einer neuen Maschine. Sie senden uns Ihre Wünsche per E-Mail oder WhatsApp, wir setzen sie um. Auf Wunsch kümmern wir uns auch um Hosting, Domain und E-Mail-Konten, sodass Sie für alles rund um Ihre Website eine einzige Anlaufstelle in Grenchen haben.",
             ],
           },
           {
             h2: "Kurze Wege: so arbeiten wir mit Ihnen zusammen",
             paragraphs: [
               "Am Anfang steht ein kostenloses Erstgespräch, bei Ihnen im Betrieb oder bei uns an der Bettlachstrasse. Wir schauen uns Ihre Website gemeinsam an, auch wenn sie von einer anderen Agentur stammt, und prüfen den technischen Zustand. Danach wissen Sie, welche Massnahmen sofort nötig sind und was warten kann. Erst dann erhalten Sie eine Offerte und entscheiden in Ruhe.",
-              "Weil wir in Grenchen sitzen, kommen wir auch zu Betrieben in den umliegenden Gemeinden gerne vorbei, etwa wenn ein Mitarbeiter eine Einführung ins Content-Management braucht oder neue Fotos entstehen sollen. Im Alltag läuft die Betreuung unkompliziert per Telefon und E-Mail. Sie haben eine feste Ansprechperson, die Ihre Website kennt und nicht bei jeder Anfrage von vorne beginnen muss.",
+              "Weil wir in Grenchen sitzen, kommen wir auch zu Betrieben in den umliegenden Gemeinden gerne vorbei, etwa wenn ein Mitarbeiter eine Einführung ins Content-Management braucht oder neue Fotos entstehen sollen. Im Alltag läuft die Betreuung unkompliziert per WhatsApp und E-Mail. Sie haben eine feste Ansprechperson, die Ihre Website kennt und nicht bei jeder Anfrage von vorne beginnen muss.",
             ],
           },
         ],
@@ -95,14 +95,14 @@ export const wartungLocal: LocalService[] = [
             h2: "Ce que comprend notre maintenance",
             paragraphs: [
               "Nous installons les mises à jour du système, des extensions et des composants, puis contrôlons les pages et formulaires essentiels. Nous effectuons des sauvegardes régulières, surveillons la disponibilité du site, gérons le certificat SSL et vérifions vos mentions de protection des données selon la nLPD. Un fabricant avec catalogue n'a pas les mêmes besoins qu'un salon de coiffure avec réservation en ligne : nous adaptons donc le périmètre à votre site.",
-              "Au-delà de la technique, nous prenons en charge les petites modifications de contenu : un nouveau poste en production, des horaires de fêtes, une certification renouvelée ou les photos d'une nouvelle machine. Il suffit de nous écrire ou de nous appeler. Si vous le souhaitez, nous gérons aussi l'hébergement, le nom de domaine et les adresses e-mail. Vous avez ainsi un seul interlocuteur à Granges pour tout ce qui touche à votre site.",
+              "Au-delà de la technique, nous prenons en charge les petites modifications de contenu : un nouveau poste en production, des horaires de fêtes, une certification renouvelée ou les photos d'une nouvelle machine. Il suffit de nous écrire. Si vous le souhaitez, nous gérons aussi l'hébergement, le nom de domaine et les adresses e-mail. Vous avez ainsi un seul interlocuteur à Granges pour tout ce qui touche à votre site.",
             ],
           },
           {
             h2: "Une collaboration de proximité",
             paragraphs: [
               "Tout commence par un premier entretien gratuit, chez vous ou dans nos locaux de la Bettlachstrasse. Nous examinons ensemble votre site, même s'il a été réalisé par une autre agence, et faisons le point sur son état technique. Vous savez ensuite ce qui est urgent et ce qui peut attendre. Ce n'est qu'après que vous recevez une offre, et vous décidez sans pression.",
-              "Installés à Granges, nous venons volontiers chez vous, en ville comme dans les communes voisines, par exemple pour former un collaborateur à la gestion des contenus ou réaliser de nouvelles photos. Au quotidien, tout se règle simplement par téléphone ou par e-mail. Vous avez un interlocuteur attitré qui connaît votre site et n'a pas besoin de tout reprendre depuis le début à chaque demande.",
+              "Installés à Granges, nous venons volontiers chez vous, en ville comme dans les communes voisines, par exemple pour former un collaborateur à la gestion des contenus ou réaliser de nouvelles photos. Au quotidien, tout se règle simplement par WhatsApp ou par e-mail. Vous avez un interlocuteur attitré qui connaît votre site et n'a pas besoin de tout reprendre depuis le début à chaque demande.",
             ],
           },
         ],
@@ -179,7 +179,7 @@ export const wartungLocal: LocalService[] = [
           },
           {
             q: "Kann ich den Support auch auf Französisch erhalten?",
-            a: "Ja. Sie erreichen uns per Telefon und E-Mail auf Deutsch oder Französisch, ganz wie es Ihnen und Ihrem Team in Biel besser passt.",
+            a: "Ja. Sie erreichen uns per WhatsApp und E-Mail auf Deutsch oder Französisch, ganz wie es Ihnen und Ihrem Team in Biel besser passt.",
           },
           {
             q: "Wir haben ein saisonales Geschäft am Bielersee. Können Sie Inhalte vor der Saison anpassen?",
@@ -238,7 +238,7 @@ export const wartungLocal: LocalService[] = [
           },
           {
             q: "Puis-je obtenir le support en français ?",
-            a: "Bien sûr. Vous nous joignez par téléphone ou par e-mail en français comme en allemand, selon ce qui convient le mieux à votre équipe à Bienne.",
+            a: "Bien sûr. Vous nous joignez par WhatsApp ou par e-mail en français comme en allemand, selon ce qui convient le mieux à votre équipe à Bienne.",
           },
           {
             q: "Mon activité au bord du lac est saisonnière. Pouvez-vous préparer les contenus avant la saison ?",
@@ -294,7 +294,7 @@ export const wartungLocal: LocalService[] = [
             h2: "Persönlich betreut, von der Altstadt bis Zuchwil",
             paragraphs: [
               "Zu Beginn treffen wir uns zu einem kostenlosen Erstgespräch, in Ihrem Geschäft oder Büro in Solothurn, bei uns oder per Videocall. Wir sehen uns Ihre Website an, prüfen Zugänge, System und Hosting und besprechen, welche Inhalte Sie selbst pflegen möchten und welche wir übernehmen. Gemeinsam erstellen wir einen einfachen Jahresplan für wiederkehrende Anpassungen.",
-              "Ob Ihr Betrieb in der Altstadt oder in der Umgebung liegt: Für Besprechungen oder eine Schulung kommen wir gerne vorbei. Die laufende Wartung erfolgt aus der Ferne, Änderungswünsche senden Sie per E-Mail oder Telefon. Sie haben eine feste Ansprechperson, die Ihren Betrieb und Ihre Saison kennt, und Sie erfahren von uns, wenn Handlungsbedarf besteht.",
+              "Ob Ihr Betrieb in der Altstadt oder in der Umgebung liegt: Für Besprechungen oder eine Schulung kommen wir gerne vorbei. Die laufende Wartung erfolgt aus der Ferne, Änderungswünsche senden Sie per E-Mail oder WhatsApp. Sie haben eine feste Ansprechperson, die Ihren Betrieb und Ihre Saison kennt, und Sie erfahren von uns, wenn Handlungsbedarf besteht.",
             ],
           },
         ],
@@ -354,7 +354,7 @@ export const wartungLocal: LocalService[] = [
             h2: "Un suivi personnel, de la vieille ville à Zuchwil",
             paragraphs: [
               "Nous commençons par un premier entretien gratuit, dans votre commerce ou votre bureau à Soleure, dans nos locaux ou en visioconférence. Nous passons votre site en revue, vérifions les accès, le système et l'hébergement, et définissons ce que vous souhaitez gérer vous-même et ce que vous nous confiez. Ensemble, nous établissons un petit calendrier annuel des mises à jour récurrentes.",
-              "Que vous soyez dans la vieille ville ou dans les environs, nous passons volontiers pour une réunion ou une formation. La maintenance courante se fait à distance et vos demandes nous parviennent par e-mail ou par téléphone. Vous avez un interlocuteur attitré qui connaît votre entreprise et votre saison, et qui vous avertit lorsqu'une action est nécessaire.",
+              "Que vous soyez dans la vieille ville ou dans les environs, nous passons volontiers pour une réunion ou une formation. La maintenance courante se fait à distance et vos demandes nous parviennent par e-mail ou par WhatsApp. Vous avez un interlocuteur attitré qui connaît votre entreprise et votre saison, et qui vous avertit lorsqu'une action est nécessaire.",
             ],
           },
         ],
@@ -420,7 +420,7 @@ export const wartungLocal: LocalService[] = [
             h2: "So betreuen wir Sie in Bern und Umgebung",
             paragraphs: [
               "Wir beginnen mit einem kostenlosen Erstgespräch, vor Ort in Bern oder per Videocall. Bei bestehenden Websites prüfen wir Zugänge, Hosting und technischen Zustand und klären, was bei einer Übergabe von Ihrer bisherigen Agentur nötig ist. Wir begleiten den Wechsel so, dass Ihre Website und Ihre E-Mails möglichst ohne Unterbruch weiterlaufen.",
-              "Die laufende Wartung erledigen wir effizient aus der Ferne. Für Besprechungen, Schulungen Ihres Teams oder grössere Anpassungen kommen wir zu Ihnen, ob in die Innenstadt oder nach Köniz. Sie erreichen Ihre Ansprechperson direkt per Telefon oder E-Mail, ohne Umweg über ein Account-Team. Wird ein Redesign sinnvoller als weitere Pflege, beraten wir Sie offen.",
+              "Die laufende Wartung erledigen wir effizient aus der Ferne. Für Besprechungen, Schulungen Ihres Teams oder grössere Anpassungen kommen wir zu Ihnen, ob in die Innenstadt oder nach Köniz. Sie erreichen Ihre Ansprechperson direkt per WhatsApp oder E-Mail, ohne Umweg über ein Account-Team. Wird ein Redesign sinnvoller als weitere Pflege, beraten wir Sie offen.",
             ],
           },
         ],
@@ -479,7 +479,7 @@ export const wartungLocal: LocalService[] = [
             h2: "Notre façon de travailler à Berne et environs",
             paragraphs: [
               "Tout commence par un premier entretien gratuit, à Berne ou en visioconférence. Pour un site existant, nous vérifions les accès, l'hébergement et l'état technique, puis clarifions ce qu'implique la reprise depuis votre agence actuelle. Nous accompagnons la transition de façon à ce que votre site et vos e-mails continuent de fonctionner, autant que possible sans interruption.",
-              "La maintenance courante se fait efficacement à distance. Pour une réunion, la formation de votre équipe ou une adaptation plus importante, nous venons chez vous, au centre-ville comme à Köniz. Vous joignez directement votre interlocuteur par téléphone ou par e-mail, sans passer par un service client. Et si une refonte devient plus judicieuse qu'un entretien prolongé, nous vous le disons franchement.",
+              "La maintenance courante se fait efficacement à distance. Pour une réunion, la formation de votre équipe ou une adaptation plus importante, nous venons chez vous, au centre-ville comme à Köniz. Vous joignez directement votre interlocuteur par WhatsApp ou par e-mail, sans passer par un service client. Et si une refonte devient plus judicieuse qu'un entretien prolongé, nous vous le disons franchement.",
             ],
           },
         ],

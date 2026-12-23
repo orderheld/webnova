@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ButtonLink } from "@/components/button";
-import { CardLink, CtaBand, FaqList, FeatureGrid, HeroCtas, PageHero, Prose, callLabel } from "@/components/blocks";
+import { CardLink, CtaBand, FaqList, FeatureGrid, HeroCtas, PageHero, Prose } from "@/components/blocks";
 import { SectorShowcase } from "@/components/sector-showcase";
 import { Art, ServiceArt } from "@/components/service-art";
 import { Icon } from "@/components/icons";
@@ -352,8 +352,8 @@ function HeroButtons({ locale }: { locale: Locale }) {
       <ButtonLink href={`#${FORM_ID}`} variant="accent">
         {u.heroCta}
       </ButtonLink>
-      <ButtonLink href={site.phoneHref} variant="ghostLight" arrow={false} icon="phone">
-        {callLabel(locale)}
+      <ButtonLink href={whatsappLink(locale)} variant="ghostLight" arrow={false} icon="chat">
+        WhatsApp
       </ButtonLink>
     </div>
   );
@@ -545,9 +545,6 @@ function FormSection({
             ))}
           </ul>
           <div className="mt-10 space-y-3 border-t border-white/10 pt-8 text-[15px]">
-            <a href={site.phoneHref} className="flex items-center gap-3 text-white/80 transition-colors hover:text-white">
-              <Icon name="phone" className="h-4 w-4 text-accent-light" /> {site.phone}
-            </a>
             <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white/80 transition-colors hover:text-white">
               <Icon name="chat" className="h-4 w-4 text-accent-light" /> {d.common.whatsapp}
             </a>

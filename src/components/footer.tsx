@@ -82,11 +82,6 @@ export function Footer({ locale, switchMap }: { locale: Locale; switchMap: Recor
             <p className={colTitle}>{d.nav.contact}</p>
             <ul className="space-y-2.5 text-[15px]">
               <li>
-                <a href={site.phoneHref} className={link}>
-                  {site.phone}
-                </a>
-              </li>
-              <li>
                 <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className={link}>
                   WhatsApp
                 </a>

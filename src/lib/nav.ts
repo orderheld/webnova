@@ -152,7 +152,6 @@ export function buildNav(locale: Locale): NavData {
     cta: { label: d.nav.cta, href: href(locale, "request") },
     menuLabel: d.nav.menu,
     closeLabel: d.nav.close,
-    phone: { label: site.phone, href: site.phoneHref },
     whatsappHref: whatsappLink(locale),
     email: site.email,
     switchMap,
