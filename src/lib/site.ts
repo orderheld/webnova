@@ -92,4 +92,5 @@ export const showReferences: boolean = true;
 // References only on request for now (Ferhat, 2026-10-08: "wir zeigen gerne auf Anfrage Referenzen"):
 // the Referenzen page shows blurred previews without names or links, and the project pages are left out
 // of the routes and sitemap and redirect to it (next.config.ts). Set to false to show the projects again.
-export const referencesOnRequest: boolean = true;
+// 2026-12-23 Ferhat: «Referenzen zeigen. und zwar alle.» Projects are public again with names and project pages.
+export const referencesOnRequest: boolean = false;

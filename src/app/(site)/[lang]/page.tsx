@@ -1,30 +1,11 @@
-import Link from "next/link";
-import { Fragment } from "react";
 import { notFound } from "next/navigation";
-import { ButtonLink } from "@/components/button";
-import { CardLink, CtaBand } from "@/components/blocks";
-import { ContactList, PortraitCard } from "@/components/editorial";
-import { HomeHero } from "@/components/home-hero";
-import { Icon } from "@/components/icons";
-import { LeadForm } from "@/components/lead-form";
-import { ServiceArt } from "@/components/service-art";
-import { SectorShowcase } from "@/components/sector-showcase";
-import type { SampleKey } from "@/components/visuals";
-import { guides } from "@/content/guides";
+import { FaqSection } from "@/components/sections";
+import { StudioHero } from "@/components/home/hero";
+import { WorkSection } from "@/components/home/work";
+import { ContactSection, PersonSection, PriceAnswer, ProcessLine, RegionLinks, ServicesIndex } from "@/components/home/offer";
 import { costAnswer } from "@/content/pricing";
-import { problems } from "@/content/problems";
-import { services } from "@/content/services";
-import { getDict } from "@/i18n/dict";
-import { getRoute, hasRoute, href, isLocale } from "@/lib/routes";
+import { getRoute, isLocale } from "@/lib/routes";
 import { pageMetadata } from "@/lib/seo";
-import {
-  FaqSection,
-  FitSection,
-  Kicker,
-  LocationsSection,
-  ProcessSection,
-  SectionHead,
-} from "@/components/sections";
 
 const homeMeta = {
   de: {
@@ -75,334 +56,31 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">) {
 
 /** Anchor ids of the home sections, per language. */
 const ids = {
-  de: { services: "leistungen", process: "ablauf", about: "ueber-uns", contact: "kontakt", faq: "fragen" },
-  fr: { services: "services", process: "methode", about: "a-propos", contact: "contact", faq: "questions" },
-};
-
-const copy = {
-  de: {
-    angebotLabel: "Leistungen",
-    angebotTitle: "Wo steht Ihre Webseite heute?",
-    angebotLead: "Ob neu, erneuert oder betreut: Webnova macht Webseiten für Unternehmen. Wählen Sie, wo Sie stehen, wir zeigen Ihnen den Weg.",
-    goals: [
-      { id: "service:webdesign", sample: "praxis" as SampleKey, t: "Neue Webseite", x: "Sie haben noch keine oder eine veraltete Webseite: wir gestalten und bauen sie neu, passend zu Ihrem Unternehmen." },
-      { id: "service:website-redesign", t: "Webseite erneuern", x: "Ihre Webseite ist da, bringt aber kaum Anfragen: wir machen sie modern, schnell und klar." },
-      { id: "service:wartung", t: "Webseite betreuen", x: "Hosting, Updates, Sicherheit und Anpassungen: Ihre Webseite bleibt aktuell, ohne dass Sie sich darum kümmern." },
-    ],
-    seeService: "Zur Leistung",
-    formulaTitle: "Eine Webseite, die zu Ihrem Betrieb passt.",
-    formula: [
-      { icon: "briefcase", t: "Ihr Angebot", x: "Was Sie leisten, klar und verständlich erklärt." },
-      { icon: "users", t: "Ihre Kundschaft", x: "Wer Sie sucht und was diese Menschen überzeugt." },
-      { icon: "activity", t: "Ihre Ziele", x: "Mehr Anfragen, Buchungen oder Bewerbungen." },
-    ],
-    formulaResult: { t: "Ihre Webseite", x: "Gestaltet und gebaut, damit aus Besuchern Kunden werden." },
-    extraTitle: "Ergänzend zu Ihrer Webseite",
-    extraLead: "Wenn es zum Projekt passt, kümmern wir uns auch darum.",
-    extras: ["seo", "local-seo", "google-profil", "onlineshop", "online-marketing", "kassensystem"],
-    problemLabel: "Typische Anliegen",
-    problemTitle: "Lieber beim Problem starten?",
-    notFoundTitle: "Ihr Anliegen ist nicht dabei?",
-    notFoundText: "Erzählen Sie uns kurz von Ihrem Betrieb. Wir sagen Ihnen ehrlich, was sich lohnt, kostenlos und unverbindlich.",
-    aboutLabel: "Über uns",
-    aboutTitle: "Persönlich, direkt und ohne Umwege über Projektteams.",
-    figures: [
-      { n: "1", t: "feste Ansprechperson vom Erstgespräch bis nach dem Launch" },
-      { n: "0", t: "Baukasten-Vorlagen: jede Webseite wird individuell gestaltet und entwickelt" },
-    ],
-    aboutMore: "Mehr über Webnova",
-    contactLabel: "Kontakt",
-    contactTitle: "Schreiben Sie uns. Sie hören innert eines Arbeitstages von uns.",
-    contactLead: "Rufen Sie an, schreiben Sie per WhatsApp oder E-Mail, oder beschreiben Sie Ihr Vorhaben direkt im Formular. Ferhat Demir meldet sich persönlich.",
-    formLabel: "Projektanfrage",
-    formTitle: "Ihr Vorhaben in zwei Minuten beschrieben.",
-    guidesAll: "Alle Ratgeber",
-    showLabel: "Beispiel-Designs",
-    showTitle: "So kann Ihre Webseite aussehen.",
-    showLead: "Jede Webseite bekommt ihren eigenen Look. Wählen Sie Ihre Branche und sehen Sie, wie Ihre Webseite auf dem Computer und auf dem Handy aussehen kann.",
-    industriesLink: "Webseiten nach Branche",
-  },
-  fr: {
-    angebotLabel: "Services",
-    angebotTitle: "Où en est votre site aujourd'hui ?",
-    angebotLead: "Nouveau, refait ou suivi : Webnova crée des sites pour les entreprises. Choisissez où vous en êtes, nous vous montrons le chemin.",
-    goals: [
-      { id: "service:webdesign", sample: "praxis" as SampleKey, t: "Nouveau site", x: "Vous n'avez pas encore de site ou il est dépassé : nous le concevons et le construisons sur mesure pour votre entreprise." },
-      { id: "service:website-redesign", t: "Refaire son site", x: "Votre site existe, mais n'apporte guère de demandes : nous le rendons moderne, rapide et clair." },
-      { id: "service:wartung", t: "Faire suivre son site", x: "Hébergement, mises à jour, sécurité et modifications : votre site reste à jour, sans que vous ayez à vous en occuper." },
-    ],
-    seeService: "Voir le service",
-    formulaTitle: "Un site qui correspond à votre entreprise.",
-    formula: [
-      { icon: "briefcase", t: "Votre offre", x: "Ce que vous faites, expliqué clairement." },
-      { icon: "users", t: "Votre clientèle", x: "Qui vous cherche et ce qui la convainc." },
-      { icon: "activity", t: "Vos objectifs", x: "Plus de demandes, de réservations ou de candidatures." },
-    ],
-    formulaResult: { t: "Votre site", x: "Conçu et construit pour transformer les visiteurs en clients." },
-    extraTitle: "En complément de votre site",
-    extraLead: "Quand cela sert le projet, nous nous en chargeons aussi.",
-    extras: ["seo", "local-seo", "google-profil", "onlineshop", "online-marketing", "kassensystem"],
-    problemLabel: "Besoins fréquents",
-    problemTitle: "Plutôt partir du problème ?",
-    notFoundTitle: "Votre besoin n'y figure pas ?",
-    notFoundText: "Parlez-nous brièvement de votre entreprise. Nous vous disons franchement ce qui en vaut la peine, gratuitement et sans engagement.",
-    aboutLabel: "À propos",
-    aboutTitle: "Personnel, direct et sans détour par des équipes de projet.",
-    figures: [
-      { n: "1", t: "interlocuteur fixe du premier entretien jusqu'après la mise en ligne" },
-      { n: "0", t: "modèle de constructeur : chaque site est conçu et développé sur mesure" },
-    ],
-    aboutMore: "En savoir plus sur Webnova",
-    contactLabel: "Contact",
-    contactTitle: "Écrivez-nous. Vous recevez une réponse sous un jour ouvrable.",
-    contactLead: "Appelez, écrivez sur WhatsApp ou par e-mail, ou décrivez votre projet directement dans le formulaire. Ferhat Demir vous répond personnellement.",
-    formLabel: "Demande de projet",
-    formTitle: "Votre projet décrit en deux minutes.",
-    guidesAll: "Tous les conseils",
-    showLabel: "Exemples de design",
-    showTitle: "Voici à quoi votre site peut ressembler.",
-    showLead: "Chaque site a son propre style. Choisissez votre secteur et découvrez à quoi votre site peut ressembler sur ordinateur et sur mobile.",
-    industriesLink: "Sites par secteur",
-  },
+  de: { work: "projekte", services: "leistungen", process: "ablauf", about: "ueber-uns", contact: "kontakt", faq: "fragen" },
+  fr: { work: "projets", services: "services", process: "methode", about: "a-propos", contact: "contact", faq: "questions" },
 };
 
 
+/**
+ * Home (redesign 2026-12): what Webnova does, for whom and why in the first screen, then real projects, services
+ * with starting prices, the cost answer, process, the contact person, FAQ and contact. Region links keep the
+ * internal links to the city pages.
+ */
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
-  const d = getDict(lang);
-  const c = copy[lang];
   const id = ids[lang];
-  const svc = (key: string) => services.find((s) => s.key === key);
-
-  const problemList = problems.filter((p) => hasRoute(`problem:${p.key}`));
-
   return (
     <>
-      <HomeHero locale={lang} />
-
-      {/* ANGEBOT: the goal question with three goals, each with its own scene. */}
-      <section id={id.services} className="section-y scroll-mt-20">
-        <div className="container-x">
-          <SectionHead eyebrow={c.angebotLabel} title={c.angebotTitle} lead={c.angebotLead} />
-          <ol className="grid gap-5 md:grid-cols-3">
-            {c.goals.map((g) => (
-              <li key={g.id}>
-                <Link href={href(lang, g.id)} className="card-soft card-hover group flex h-full flex-col overflow-hidden p-3">
-                  <ServiceArt service={g.id.replace("service:", "")} sample={g.sample} locale={lang} className="aspect-[5/4]" />
-                  <div className="flex flex-1 flex-col px-3 pb-3 pt-5">
-                    <h3 className="font-display text-[clamp(1.35rem,2vw,1.6rem)] font-semibold leading-[1.25] transition-colors group-hover:text-accent">{g.t}</h3>
-                    <p className="mt-2.5 text-[15.5px] leading-relaxed text-ink-soft">{g.x}</p>
-                    <span className="link-arrow mt-auto pt-5">
-                      {c.seeService}
-                      <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                    </span>
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ol>
-
-          {/* Everything beyond websites stays a compact side note under the three goals. */}
-          <div className="mt-6 rounded-2xl bg-bg-2 p-5 ring-1 ring-inset ring-line sm:p-6 lg:flex lg:items-center lg:justify-between lg:gap-10">
-            <div>
-              <p className="font-display text-[17px] font-semibold">{c.extraTitle}</p>
-              <p className="mt-1 text-[14.5px] text-ink-soft">{c.extraLead}</p>
-            </div>
-            <p className="mt-4 flex flex-wrap gap-2 text-[14px] lg:mt-0 lg:justify-end">
-              {c.extras
-                .map(svc)
-                .filter((x) => x !== undefined)
-                .filter((x) => hasRoute(`service:${x.key}`))
-                .map((m) => (
-                  <Link key={m.key} href={href(lang, `service:${m.key}`)} className="rounded-full bg-white px-3.5 py-1.5 text-ink-soft ring-1 ring-inset ring-line transition-colors hover:text-accent hover:ring-accent/30">
-                    {m.content[lang].navLabel}
-                  </Link>
-                ))}
-            </p>
-          </div>
-
-          {/* The formula: what a fitting website is made of. */}
-          <div className="stage-accent mt-14 rounded-3xl p-5 text-white sm:p-8 md:mt-16 lg:p-10">
-            <p className="kicker-light mb-6 lg:mb-8">{c.formulaTitle}</p>
-            <ol className="grid items-stretch gap-3 lg:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1.15fr] lg:gap-4">
-              {c.formula.map((f, i) => (
-                <Fragment key={f.t}>
-                  {i > 0 && <Operator sign="+" />}
-                  <li className="rounded-2xl bg-white/[0.08] p-5 ring-1 ring-inset ring-white/15">
-                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-accent-light">
-                      <Icon name={f.icon} className="h-5 w-5" />
-                    </span>
-                    <p className="mt-4 font-display text-[19px] font-semibold">{f.t}</p>
-                    <p className="mt-1.5 text-[14.5px] leading-relaxed text-white/70">{f.x}</p>
-                  </li>
-                </Fragment>
-              ))}
-              <Operator sign="=" />
-              <li className="rounded-2xl bg-white p-5 text-ink shadow-[0_24px_48px_-24px_rgb(10_22_34/0.6)]">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-accent text-white">
-                  <Icon name="layout" className="h-5 w-5" />
-                </span>
-                <p className="mt-4 font-display text-[19px] font-semibold text-accent">{c.formulaResult.t}</p>
-                <p className="mt-1.5 text-[14.5px] leading-relaxed text-ink-soft">{c.formulaResult.x}</p>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      {/* ANLIEGEN: start from a problem, or simply ask. */}
-      <section className="section-y bg-bg-2">
-        <div className="container-x grid gap-10 md:grid-cols-12 md:gap-8">
-          {problemList.length > 0 && (
-            <div className="md:col-span-7">
-              <Kicker className="mb-5">{c.problemLabel}</Kicker>
-              <h2 className="h-section">{c.problemTitle}</h2>
-              <ul className="mt-8 grid gap-2.5 sm:grid-cols-2">
-                {problemList.map((p) => (
-                  <li key={p.key}>
-                    <Link href={href(lang, `problem:${p.key}`)} className="group flex h-full items-center gap-3 rounded-2xl bg-white px-4 py-3.5 text-[15.5px] ring-1 ring-inset ring-line transition-colors hover:text-accent hover:ring-accent/30">
-                      <Icon name={p.icon} className="h-5 w-5 shrink-0 text-bright group-hover:text-accent" />
-                      <span className="flex-1">{p.content[lang].navLabel}</span>
-                      <Icon name="arrow" className="h-4 w-4 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5" />
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-          <div className="stage-accent flex flex-col justify-between gap-8 rounded-3xl p-8 text-white md:col-span-5 md:self-end">
-            <div>
-              <p className="font-display text-[24px] font-semibold leading-[1.25]">{c.notFoundTitle}</p>
-              <p className="mt-3 text-[15.5px] leading-relaxed text-white/75">{c.notFoundText}</p>
-            </div>
-            <div>
-              <ButtonLink href={href(lang, "request")} variant="light">
-                {d.nav.cta}
-              </ButtonLink>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* BEISPIEL-DESIGNS: sector preview with scroll videos. Physio Salvia and Trattoria Velluto are left out, the goal cards above already show them. */}
-      <section className="section-y overflow-hidden">
-        <div className="container-x">
-          <SectionHead
-            eyebrow={c.showLabel}
-            title={c.showTitle}
-            lead={c.showLead}
-            action={
-              <Link href={href(lang, "industries")} className="link-arrow">
-                {c.industriesLink}
-                <Icon name="arrow" className="h-4 w-4" />
-              </Link>
-            }
-          />
-          <SectorShowcase locale={lang} keys={["coiffeur-beauty", "handwerk", "treuhand", "fitness", "cafe-baeckerei", "immobilien", "autogewerbe", "detailhandel"]} />
-        </div>
-      </section>
-
-      {/* ABLAUF */}
-      <ProcessSection locale={lang} id={id.process} title={d.home.processTitle} />
-
-      {/* ÜBER UNS: the owner's portrait, two text columns and two true figures. */}
-      <section id={id.about} className="section-y scroll-mt-20">
-        <div className="container-x grid items-center gap-14 lg:grid-cols-12">
-          <PortraitCard locale={lang} className="mx-auto w-full max-w-[420px] lg:col-span-5" />
-          <div className="lg:col-span-7">
-            <Kicker className="mb-5">{c.aboutLabel}</Kicker>
-            <h2 className="h-section">{c.aboutTitle}</h2>
-            <div className="mt-8 grid gap-8 text-[16px] leading-relaxed text-ink-soft md:grid-cols-2">
-              {d.pages.aboutSections.slice(0, 2).map((sec) => (
-                <div key={sec.h2}>
-                  <h3 className="mb-3 font-display text-[19px] font-semibold text-ink">{sec.h2}</h3>
-                  {sec.paragraphs.map((p) => (
-                    <p key={p} className="mb-4">
-                      {p}
-                    </p>
-                  ))}
-                </div>
-              ))}
-            </div>
-            <dl className="mt-6 grid gap-4 sm:grid-cols-2">
-              {c.figures.map((f) => (
-                <div key={f.n} className="rounded-2xl bg-bright-soft p-5">
-                  <dt className="font-display text-[clamp(2.5rem,4vw,3.25rem)] font-semibold leading-none text-accent">{f.n}</dt>
-                  <dd className="mt-3 text-[15px] leading-relaxed text-ink-soft">{f.t}</dd>
-                </div>
-              ))}
-            </dl>
-            <Link href={href(lang, "about")} className="link-arrow mt-8">
-              {c.aboutMore}
-              <Icon name="arrow" className="h-4 w-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* KONTAKT: contact list and the lead form. */}
-      <section id={id.contact} className="section-y scroll-mt-20 bg-bg-2">
-        <div className="container-x">
-          <SectionHead eyebrow={c.contactLabel} title={c.contactTitle} />
-          <div className="grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <p className="lead">{c.contactLead}</p>
-              <ContactList locale={lang} hours className="mt-8" />
-            </div>
-            <div className="lg:col-span-7">
-              <div className="rounded-3xl bg-white p-5 shadow-card ring-1 ring-line sm:p-8">
-                <p className="label mb-2">{c.formLabel}</p>
-                <h3 className="h-block mb-6">{c.formTitle}</h3>
-                <LeadForm locale={lang} t={d.form} thanksHref={href(lang, "thanks")} privacyHref={href(lang, "legal:datenschutz")} source="home" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SEO appendix: fit, locations, guides and the FAQ. */}
-      <FitSection locale={lang} />
-
-      <LocationsSection locale={lang} />
-
-      <section className="container-x section-y">
-        <SectionHead
-          eyebrow={d.home.guidesEyebrow}
-          title={d.home.guidesTitle}
-          action={
-            <Link href={href(lang, "guides")} className="link-arrow">
-              {c.guidesAll}
-              <Icon name="arrow" className="h-4 w-4" />
-            </Link>
-          }
-        />
-        <div className="grid gap-4 md:grid-cols-3">
-          {guides.slice(0, 3).map((g) => (
-            <CardLink
-              key={g.key}
-              href={href(lang, `guide:${g.key}`)}
-              icon="file"
-              meta={`${g.readingMinutes} ${d.common.minutes}`}
-              title={g.content[lang].h1}
-              text={g.content[lang].lead}
-            />
-          ))}
-        </div>
-      </section>
-
+      <StudioHero locale={lang} />
+      <WorkSection locale={lang} id={id.work} />
+      <ServicesIndex locale={lang} id={id.services} />
+      <PriceAnswer locale={lang} />
+      <ProcessLine locale={lang} id={id.process} />
+      <PersonSection locale={lang} id={id.about} />
       <FaqSection locale={lang} faq={homeFaq[lang]} id={id.faq} />
-      <div className="pt-20 md:pt-28">
-        <CtaBand locale={lang} />
-      </div>
+      <ContactSection locale={lang} id={id.contact} />
+      <RegionLinks locale={lang} />
     </>
-  );
-}
-
-function Operator({ sign }: { sign: "+" | "=" }) {
-  return (
-    <li aria-hidden="true" className="grid place-items-center">
-      <span className="grid h-9 w-9 place-items-center rounded-full bg-white/10 font-display text-[20px] font-semibold text-accent-light ring-1 ring-inset ring-white/20">{sign}</span>
-    </li>
   );
 }

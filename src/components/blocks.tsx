@@ -156,34 +156,38 @@ export function FaqList({ locale, faq, id }: { locale: Locale; faq: Faq[]; id?: 
   const t = faqAsk[locale];
   if (!faq.length) return null;
   return (
-    <section id={id} className="section-y scroll-mt-20 bg-bg-2">
-      <div className="container-x grid gap-10 md:grid-cols-12">
+    <section id={id} aria-labelledby={id ? `${id}-title` : undefined} className="section-y scroll-mt-20">
+      <div className="container-x grid gap-12 md:grid-cols-12">
         <div className="md:col-span-4">
-          <p className="kicker mb-5">FAQ</p>
-          <h2 className="h-section">{d.common.faq}</h2>
-          <div className="mt-10 hidden rounded-2xl bg-white p-6 ring-1 ring-line md:block">
-            <p className="font-display text-[17px] font-semibold tracking-[-0.01em]">{t.q}</p>
-            <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{t.a}</p>
-            <div className="mt-4 flex flex-col gap-2 text-[15px]">
-              <a href={site.phoneHref} className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
-                <Icon name="phone" className="h-4 w-4 text-bright" /> {site.phone}
-              </a>
-              <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
-                <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
-              </a>
+          <div className="md:sticky md:top-32">
+            <p className="eyebrow mb-5">FAQ</p>
+            <h2 id={id ? `${id}-title` : undefined} className="h-display text-[clamp(2rem,3.4vw,3rem)]">
+              {d.common.faq}
+            </h2>
+            <div className="mt-10 hidden border-t border-line pt-6 md:block">
+              <p className="font-display text-[17px] font-semibold tracking-[-0.01em]">{t.q}</p>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{t.a}</p>
+              <div className="mt-4 flex flex-col gap-2 text-[15px]">
+                <a href={site.phoneHref} className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
+                  <Icon name="phone" className="h-4 w-4 text-bright" /> {site.phone}
+                </a>
+                <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
+                  <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>
-        <div className="space-y-3 md:col-span-8">
+        <div className="border-t border-ink/15 md:col-span-8">
           {faq.map((f, i) => (
-            <details key={i} className="group rounded-2xl bg-white px-5 ring-1 ring-line transition-shadow open:shadow-card sm:px-6 [&_summary::-webkit-details-marker]:hidden">
-              <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-start gap-x-4 py-5 font-display text-[17px] font-medium leading-[1.4] transition-colors hover:text-accent md:text-[18.5px]">
+            <details key={i} className="group border-b border-ink/15 [&_summary::-webkit-details-marker]:hidden">
+              <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-start gap-x-6 py-6 font-display text-[18px] font-medium leading-[1.35] tracking-[-0.01em] transition-colors hover:text-bright md:text-[20px]">
                 {f.q}
-                <span aria-hidden="true" className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line text-accent transition-all duration-300 group-open:rotate-45 group-open:border-accent group-open:bg-accent group-open:text-white">
+                <span aria-hidden="true" className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full ring-1 ring-inset ring-ink/15 text-accent transition-all duration-300 group-open:rotate-45 group-open:bg-accent group-open:text-white group-open:ring-accent">
                   <Icon name="plus" className="h-4 w-4" />
                 </span>
               </summary>
-              <p className="-mt-1 max-w-2xl pb-6 text-[16px] leading-relaxed text-ink-soft">
+              <p className="-mt-1 max-w-2xl pb-7 text-[16px] leading-relaxed text-ink-soft">
                 <RichText text={f.a} locale={locale} />
               </p>
             </details>
