@@ -88,7 +88,7 @@ export const googleProfil: Service = {
       process: [
         {
           title: "Kurzes Gespräch",
-          text: "Wir klären am Telefon, was Sie anbieten, wo Sie tätig sind und ob es schon ein Profil gibt.",
+          text: "Wir klären per WhatsApp oder Videocall, was Sie anbieten, wo Sie tätig sind und ob es schon ein Profil gibt.",
         },
         {
           title: "Angaben und Fotos",
@@ -262,7 +262,7 @@ export const googleProfil: Service = {
       process: [
         {
           title: "Bref entretien",
-          text: "Par téléphone, nous clarifions ce que vous proposez, où vous travaillez et si une fiche existe déjà.",
+          text: "Par WhatsApp ou en visio, nous clarifions ce que vous proposez, où vous travaillez et si une fiche existe déjà.",
         },
         {
           title: "Informations et photos",
@@ -304,7 +304,7 @@ export const googleProfil: Service = {
         {
           h2: "Comment se passe la validation par Google",
           paragraphs: [
-            "Avant qu'une nouvelle fiche soit publique, Google veut s'assurer que votre entreprise existe vraiment. Selon le cas, Google demande une courte vidéo de vos locaux, un code par téléphone ou par e-mail, ou une carte postale envoyée à votre adresse. C'est Google qui décide de la méthode proposée.",
+            "Avant qu'une nouvelle fiche soit publique, Google veut s'assurer que votre entreprise existe vraiment. Selon le cas, Google demande une courte vidéo de vos locaux, un code par WhatsApp ou par e-mail, ou une carte postale envoyée à votre adresse. C'est Google qui décide de la méthode proposée.",
             "Nous préparons tout pour que la validation réussisse du premier coup : des données cohérentes, la bonne catégorie et une adresse qui correspond à l'enseigne sur place. Pour une vidéo, nous vous indiquons précisément ce qu'elle doit montrer.",
           ],
         },

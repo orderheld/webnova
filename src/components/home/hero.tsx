@@ -3,7 +3,7 @@ import type { Locale } from "@/content/types";
 import { chf, packagePrice } from "@/content/pricing";
 import { getDict } from "@/i18n/dict";
 import { href } from "@/lib/routes";
-import { site, whatsappLink } from "@/lib/site";
+import { whatsappLink } from "@/lib/site";
 import { Icon } from "../icons";
 import { Browser, Phone, shots } from "./devices";
 
@@ -13,7 +13,6 @@ const t = {
     h1: "Webseiten, die Ihrem KMU Anfragen bringen.",
     lead: (from: string) =>
       `Webnova plant, schreibt und baut Webseiten für kleine und mittlere Unternehmen in der ganzen Schweiz. Ein fester Ansprechpartner, klare Preise ab ${from} exkl. MWST und eine Seite, die auf dem Handy überzeugt und bei Google gefunden wird.`,
-    call: "Anrufen",
     note: "Erstgespräch kostenlos · Antwort innert eines Arbeitstages",
     shown: "Gezeigt: GYAN Hair Salon, Biel und Winter Post, Solothurn",
     altDesk: "Startseite von GYAN Hair Salon auf dem Computer",
@@ -24,7 +23,6 @@ const t = {
     h1: "Des sites qui apportent des demandes à votre PME.",
     lead: (from: string) =>
       `Webnova conçoit, rédige et développe des sites internet pour les petites et moyennes entreprises dans toute la Suisse. Un interlocuteur fixe, des prix clairs dès ${from} hors TVA et un site qui convainc sur mobile et se trouve sur Google.`,
-    call: "Appeler",
     note: "Premier entretien gratuit · Réponse sous un jour ouvrable",
     shown: "Montrés : GYAN Hair Salon, Bienne et Winter Post, Soleure",
     altDesk: "Page d'accueil de GYAN Hair Salon sur ordinateur",
@@ -67,19 +65,9 @@ export function StudioHero({ locale }: { locale: Locale }) {
               <Icon name="chat" className="h-4 w-4 text-accent-light" />
               WhatsApp
             </a>
-            <a
-              href={site.phoneHref}
-              className="inline-flex min-h-13 items-center gap-2 rounded-full px-5 text-[15.5px] font-medium text-white ring-1 ring-inset ring-white/25 transition-colors hover:bg-white/[0.06] hover:ring-white/50"
-            >
-              <Icon name="phone" className="h-4 w-4 text-accent-light" />
-              {c.call}
-            </a>
           </div>
           <p className="hero-in mt-6 text-[14px] text-white/55 [--d:300ms]">
-            {c.note} ·{" "}
-            <a href={site.phoneHref} className="whitespace-nowrap text-white/75 underline decoration-white/25 underline-offset-4 hover:text-white">
-              {site.phone}
-            </a>
+            {c.note}
           </p>
         </div>
 

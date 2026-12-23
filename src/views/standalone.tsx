@@ -1,5 +1,5 @@
 import { ButtonLink } from "@/components/button";
-import { CardLink, CtaBand, CtaCard, FaqList, FeatureGrid, PageHero, Prose, TrustList, callLabel } from "@/components/blocks";
+import { CardLink, CtaBand, CtaCard, FaqList, FeatureGrid, PageHero, Prose, TrustList } from "@/components/blocks";
 import { WebsiteCheckForm } from "@/components/website-check-form";
 import { ImpressumGenerator } from "@/components/impressum-generator";
 import { guides } from "@/content/guides";
@@ -9,7 +9,7 @@ import type { Locale } from "@/content/types";
 import { getDict } from "@/i18n/dict";
 import { hasRoute, href } from "@/lib/routes";
 import { JsonLd, breadcrumbLd, faqLd, orgId } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { site, whatsappLink } from "@/lib/site";
 
 const ui = {
   de: {
@@ -99,8 +99,8 @@ export function StandalonePageView({ locale, pageKey }: { locale: Locale; pageKe
           <ButtonLink href={`#${isTool ? TOOL_ID : FORM_ID}`} variant="accent" className={isTool ? "" : "lg:hidden"}>
             {isTool ? t.toTool : t.toForm}
           </ButtonLink>
-          <ButtonLink href={site.phoneHref} variant="ghostLight" arrow={false} icon="phone">
-            {callLabel(locale)}
+          <ButtonLink href={whatsappLink(locale)} variant="ghostLight" arrow={false} icon="chat">
+            WhatsApp
           </ButtonLink>
         </div>
         {!isTool && <TrustList locale={locale} dark className="mt-8 sm:flex sm:flex-wrap sm:gap-x-6 sm:gap-y-2 sm:space-y-0" />}
@@ -147,8 +147,8 @@ export function StandalonePageView({ locale, pageKey }: { locale: Locale; pageKe
                 <ButtonLink href={`#${FORM_ID}`} variant="accent" className="mt-7 w-full">
                   {t.toForm}
                 </ButtonLink>
-                <ButtonLink href={site.phoneHref} variant="ghostLight" arrow={false} icon="phone" className="mt-3 w-full">
-                  {callLabel(locale)}
+                <ButtonLink href={whatsappLink(locale)} variant="ghostLight" arrow={false} icon="chat" className="mt-3 w-full">
+                  WhatsApp
                 </ButtonLink>
               </div>
             )}

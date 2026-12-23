@@ -31,8 +31,8 @@ export const site = {
   vatNumberFr: "CHE-439.891.660 TVA",
   url: siteUrl,
   email: "kontakt@webnova.ch",
-  phone: "+41 32 543 80 96",
-  phoneHref: "tel:+41325438096",
+  // WhatsApp only (Ferhat 2026-12-23: «ich habe da nur whatsapp, keine direkte nummer»). Never show it as a phone number or tel: link.
+  whatsappNumber: "+41 32 543 80 96",
   whatsappHref: "https://wa.me/41325438096",
   address: {
     street: "Bettlachstrasse 45",

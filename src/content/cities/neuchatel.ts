@@ -43,7 +43,7 @@ export const neuchatel: City = {
         {
           h2: "Zusammenarbeit über die Sprachgrenze",
           paragraphs: [
-            "Für das Erstgespräch und wichtige Workshops kommen wir gerne zu Ihnen nach Neuenburg. Zwischendurch arbeiten wir per Videocall und Telefon, auf Französisch oder Deutsch, ganz wie es Ihnen lieber ist. Sie haben während des ganzen Projekts eine feste Ansprechperson und erhalten Entwürfe früh zur Ansicht.",
+            "Für das Erstgespräch und wichtige Workshops kommen wir gerne zu Ihnen nach Neuenburg. Zwischendurch arbeiten wir per Videocall und WhatsApp, auf Französisch oder Deutsch, ganz wie es Ihnen lieber ist. Sie haben während des ganzen Projekts eine feste Ansprechperson und erhalten Entwürfe früh zur Ansicht.",
             "Jedes Projekt beginnt mit einer kostenlosen Erstberatung und einer unverbindlichen Offerte. Nach dem Launch übernehmen wir auf Wunsch Wartung, Hosting, Suchmaschinenoptimierung und Werbekampagnen auf Google und Meta. So erhalten Sie eine Webagentur, die schnell erreichbar ist, ohne Overhead einer Grossagentur arbeitet und den Schweizer KMU-Alltag beidseits der Sprachgrenze gut kennt.",
           ],
         },
@@ -55,7 +55,7 @@ export const neuchatel: City = {
         },
         {
           q: "Kommen Sie für Besprechungen nach Neuenburg?",
-          a: "Ja. Für das Erstgespräch und wichtige Termine kommen wir gerne zu Ihnen, alles Weitere erledigen wir per Videocall oder Telefon.",
+          a: "Ja. Für das Erstgespräch und wichtige Termine kommen wir gerne zu Ihnen, alles Weitere erledigen wir per Videocall oder WhatsApp.",
         },
         {
           q: "Können Sie eine dreisprachige Webseite umsetzen?",
@@ -98,7 +98,7 @@ export const neuchatel: City = {
         {
           h2: "Une collaboration simple, en français",
           paragraphs: [
-            "Pour le premier entretien et les ateliers importants, nous venons volontiers chez vous à Neuchâtel. Le reste du temps, nous échangeons par visioconférence ou par téléphone, en français. Vous avez un interlocuteur unique pendant tout le projet et voyez les premières maquettes rapidement.",
+            "Pour le premier entretien et les ateliers importants, nous venons volontiers chez vous à Neuchâtel. Le reste du temps, nous échangeons par visioconférence ou par WhatsApp, en français. Vous avez un interlocuteur unique pendant tout le projet et voyez les premières maquettes rapidement.",
             "Chaque projet commence par un premier conseil gratuit et une offre sans engagement. Après la mise en ligne, nous assurons sur demande la maintenance, l'hébergement, le référencement et vos campagnes Google et Meta. Vous bénéficiez d'une agence web réactive, qui connaît le quotidien des PME suisses des deux côtés de la frontière linguistique, sans les frais d'une grande structure.",
           ],
         },
@@ -110,7 +110,7 @@ export const neuchatel: City = {
         },
         {
           q: "Venez-vous à Neuchâtel pour les rendez-vous ?",
-          a: "Oui. Nous nous déplaçons volontiers pour le premier entretien et les rendez-vous importants, le reste se règle par visioconférence ou par téléphone.",
+          a: "Oui. Nous nous déplaçons volontiers pour le premier entretien et les rendez-vous importants, le reste se règle par visioconférence ou par WhatsApp.",
         },
         {
           q: "Pourquoi un site bilingue pour une entreprise neuchâteloise ?",

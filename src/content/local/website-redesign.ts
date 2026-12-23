@@ -42,7 +42,7 @@ export const redesignLocal: LocalService[] = [
           {
             h2: "Kurze Wege von der Bettlachstrasse bis zum Launch",
             paragraphs: [
-              "Weil unser Büro in Grenchen liegt, findet das Erstgespräch meist dort statt, wo Ihr Unternehmen arbeitet: in der Produktionshalle, im Laden oder in der Praxis. So sehen wir Ihre Produkte und Abläufe mit eigenen Augen, was die neue Webseite spürbar authentischer macht. Zwischenstände besprechen wir je nach Wunsch persönlich, telefonisch oder per Video.",
+              "Weil unser Büro in Grenchen liegt, findet das Erstgespräch meist dort statt, wo Ihr Unternehmen arbeitet: in der Produktionshalle, im Laden oder in der Praxis. So sehen wir Ihre Produkte und Abläufe mit eigenen Augen, was die neue Webseite spürbar authentischer macht. Zwischenstände besprechen wir je nach Wunsch persönlich, per WhatsApp oder per Video.",
               "Der Ablauf ist klar gegliedert: Analyse, Konzept, Design, Umsetzung, Tests auf allen gängigen Geräten und Launch. Sie geben jeden wichtigen Schritt frei und wissen jederzeit, woran wir arbeiten. Nach dem Relaunch bleiben wir in der Nähe. Wir übernehmen auf Wunsch Wartung, Sicherheitsupdates und Hosting, und wenn neue Produktbilder oder eine Schulung im Content-Management anstehen, kommen wir gerne vorbei, statt Sie auf ein Ticket warten zu lassen.",
             ],
           },
@@ -101,7 +101,7 @@ export const redesignLocal: LocalService[] = [
           {
             h2: "De la Bettlachstrasse à la mise en ligne",
             paragraphs: [
-              "Comme notre bureau est à Granges, le premier entretien a souvent lieu là où vous travaillez : dans l'atelier, au magasin ou au cabinet. Nous voyons ainsi vos produits et votre quotidien de nos propres yeux, ce qui rend le nouveau site plus authentique. Pour les étapes intermédiaires, nous nous adaptons : rencontre, téléphone ou visioconférence, selon ce qui vous convient.",
+              "Comme notre bureau est à Granges, le premier entretien a souvent lieu là où vous travaillez : dans l'atelier, au magasin ou au cabinet. Nous voyons ainsi vos produits et votre quotidien de nos propres yeux, ce qui rend le nouveau site plus authentique. Pour les étapes intermédiaires, nous nous adaptons : rencontre, WhatsApp ou visioconférence, selon ce qui vous convient.",
               "Le déroulement est simple : analyse, concept, design, réalisation, tests sur tous les appareils courants, puis mise en ligne. Vous validez chaque étape importante et savez toujours où en est le projet. Après le lancement, nous restons à proximité : maintenance, mises à jour de sécurité et hébergement sur demande. Et s'il faut de nouvelles photos de produits ou une formation à la gestion du contenu, nous passons volontiers chez vous plutôt que de vous faire attendre.",
             ],
           },

@@ -215,7 +215,7 @@ export function ProcessLine({ locale, id }: { locale: Locale; id?: string }) {
 const personCopy = {
   de: {
     eyebrow: "Ihr Ansprechpartner",
-    quote: "Sie sprechen vom ersten Anruf bis nach dem Launch mit mir. Keine Projektteams, keine Weiterleitung.",
+    quote: "Sie sprechen vom ersten Gespräch bis nach dem Launch mit mir. Keine Projektteams, keine Weiterleitung.",
     name: "Ferhat Demir",
     role: "Webnova, Grenchen",
     text: "Ich plane, gestalte und programmiere Webseiten für Schweizer KMU, auf Deutsch und Französisch. Webnova arbeitet ohne Baukasten-Vorlagen: Jede Seite wird für das Unternehmen gebaut, das sie braucht.",
@@ -256,9 +256,6 @@ export function PersonSection({ locale, id }: { locale: Locale; id?: string }) {
           </p>
           <p className="mt-8 max-w-[36rem] text-[16.5px] leading-relaxed text-ink-soft">{c.text}</p>
           <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-[15px] font-medium">
-            <a href={site.phoneHref} className="inline-flex items-center gap-2 text-accent hover:text-bright">
-              <Icon name="phone" className="h-4 w-4" /> {site.phone}
-            </a>
             <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-accent hover:text-bright">
               <Icon name="chat" className="h-4 w-4" /> WhatsApp
             </a>

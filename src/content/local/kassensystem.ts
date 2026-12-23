@@ -50,7 +50,7 @@ export const kassensystemLocal: LocalService[] = [
         faq: [
           {
             q: "Kommen Sie in Grenchen vorbei, wenn wir Hilfe brauchen?",
-            a: "Ja. Unser Büro liegt an der Bettlachstrasse 45, für Installation und Schulung kommen wir zu Ihnen in den Betrieb. Viele Fragen lassen sich zudem direkt am Telefon klären. Wie die Betreuung nach dem Start aussieht, halten wir in der Offerte fest.",
+            a: "Ja. Unser Büro liegt an der Bettlachstrasse 45, für Installation und Schulung kommen wir zu Ihnen in den Betrieb. Viele Fragen lassen sich zudem direkt per WhatsApp klären. Wie die Betreuung nach dem Start aussieht, halten wir in der Offerte fest.",
           },
           {
             q: "Können wir die Kasse während des laufenden Betriebs umstellen?",
@@ -114,7 +114,7 @@ export const kassensystemLocal: LocalService[] = [
           },
           {
             q: "Passez-vous chez nous à Granges en cas de question ?",
-            a: "Oui. Notre bureau se trouve à Granges même. Pour l'installation et la formation, nous venons dans votre établissement. Beaucoup de questions se règlent aussi par téléphone. Les modalités du suivi figurent dans l'offre.",
+            a: "Oui. Notre bureau se trouve à Granges même. Pour l'installation et la formation, nous venons dans votre établissement. Beaucoup de questions se règlent aussi par WhatsApp. Les modalités du suivi figurent dans l'offre.",
           },
           {
             q: "Puis-je garder mes imprimantes et ma tablette actuelles ?",
@@ -424,7 +424,7 @@ export const kassensystemLocal: LocalService[] = [
           {
             h2: "So arbeiten wir mit Berner Betrieben",
             paragraphs: [
-              "Die kostenlose Erstberatung führen wir bei Ihnen in Bern durch, ob in der Altstadt, in Bümpliz oder in einer Gemeinde im Bern-Mittelland. Wir sehen uns Abläufe, Platzverhältnisse und vorhandene Geräte an und klären, welche Funktionen nötig sind. Weitere Abstimmungen erledigen wir effizient per Telefon oder Videocall. Sie erhalten eine individuelle, klare Offerte, die genau beschreibt, was eingerichtet wird und wie die Einführung abläuft.",
+              "Die kostenlose Erstberatung führen wir bei Ihnen in Bern durch, ob in der Altstadt, in Bümpliz oder in einer Gemeinde im Bern-Mittelland. Wir sehen uns Abläufe, Platzverhältnisse und vorhandene Geräte an und klären, welche Funktionen nötig sind. Weitere Abstimmungen erledigen wir effizient per WhatsApp oder Videocall. Sie erhalten eine individuelle, klare Offerte, die genau beschreibt, was eingerichtet wird und wie die Einführung abläuft.",
               "Die Artikel erfassen wir vorab gemeinsam mit Ihnen, damit am Starttag nur noch installiert und geschult werden muss. Zur Inbetriebnahme kommen wir nach Bern, richten Geräte und Drucker ein und begleiten die ersten Stunden im Betrieb. Bei mehreren Standorten planen wir die Umstellung Filiale für Filiale. Danach erreichen Sie direkt Ihre feste Ansprechperson, ohne Hotline-Warteschlange, und für Erweiterungen kommen wir wieder vorbei.",
             ],
           },
@@ -432,7 +432,7 @@ export const kassensystemLocal: LocalService[] = [
         faq: [
           {
             q: "Betreuen Sie Kassensysteme auch vor Ort in Bern?",
-            a: "Ja. Erstgespräch, Installation und Schulung machen wir vor Ort in Bern, viele Fragen im Alltag lassen sich zudem rasch telefonisch klären.",
+            a: "Ja. Erstgespräch, Installation und Schulung machen wir vor Ort in Bern, viele Fragen im Alltag lassen sich zudem rasch per WhatsApp klären.",
           },
           {
             q: "Wir haben mehrere Filialen in Bern und der Agglomeration. Geht das in einem System?",
@@ -484,15 +484,15 @@ export const kassensystemLocal: LocalService[] = [
           {
             h2: "Notre façon de travailler avec les établissements bernois",
             paragraphs: [
-              "Le premier conseil gratuit a lieu chez vous à Berne, que vous soyez dans la vieille ville, à Bümpliz ou dans une commune de la région. Nous examinons vos processus, l'espace disponible et le matériel en place, puis définissons les fonctions nécessaires. Les échanges suivants se font efficacement par téléphone ou en visioconférence. Vous recevez une offre individuelle et claire qui décrit précisément l'installation et le déroulement de la mise en service.",
-              "Nous saisissons les articles avec vous à l'avance, de sorte que le jour du démarrage soit consacré à l'installation et à la formation. Pour la mise en service, nous venons à Berne, installons appareils et imprimantes et accompagnons les premières heures d'exploitation. En cas de plusieurs sites, nous procédons succursale par succursale. Ensuite, vous joignez directement votre interlocuteur attitré, sans file d'attente téléphonique.",
+              "Le premier conseil gratuit a lieu chez vous à Berne, que vous soyez dans la vieille ville, à Bümpliz ou dans une commune de la région. Nous examinons vos processus, l'espace disponible et le matériel en place, puis définissons les fonctions nécessaires. Les échanges suivants se font efficacement par WhatsApp ou en visioconférence. Vous recevez une offre individuelle et claire qui décrit précisément l'installation et le déroulement de la mise en service.",
+              "Nous saisissons les articles avec vous à l'avance, de sorte que le jour du démarrage soit consacré à l'installation et à la formation. Pour la mise en service, nous venons à Berne, installons appareils et imprimantes et accompagnons les premières heures d'exploitation. En cas de plusieurs sites, nous procédons succursale par succursale. Ensuite, vous joignez directement votre interlocuteur attitré, sans file d'attente.",
             ],
           },
         ],
         faq: [
           {
             q: "Assurez-vous aussi le suivi de caisses sur place à Berne ?",
-            a: "Oui. Premier entretien, installation et formation se font sur place à Berne, et beaucoup de questions du quotidien se règlent rapidement par téléphone.",
+            a: "Oui. Premier entretien, installation et formation se font sur place à Berne, et beaucoup de questions du quotidien se règlent rapidement par WhatsApp.",
           },
           {
             q: "Notre personnel francophone peut-il être formé en français ?",

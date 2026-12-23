@@ -42,7 +42,7 @@ export const wartung: Service = {
         },
         {
           title: "Persönlicher Support",
-          text: "Sie haben einen festen Ansprechpartner, der Ihre Website kennt. Per Telefon oder E-Mail.",
+          text: "Sie haben einen festen Ansprechpartner, der Ihre Website kennt. Per WhatsApp oder E-Mail.",
         },
       ],
       sections: [
@@ -137,7 +137,7 @@ export const wartung: Service = {
         },
         {
           title: "Support personnalisé",
-          text: "Un interlocuteur attitré, qui connaît votre site, par téléphone ou par e-mail.",
+          text: "Un interlocuteur attitré, qui connaît votre site, par WhatsApp ou par e-mail.",
         },
       ],
       sections: [

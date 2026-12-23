@@ -44,7 +44,7 @@ export const biel: City = {
         {
           h2: "Persönlich in Biel, effizient per Videocall",
           paragraphs: [
-            "Für das Erstgespräch, Workshops oder Fotoaufnahmen kommen wir gerne zu Ihnen, ob in die Altstadt oder ins Bözingenfeld. Zwischendurch arbeiten wir effizient per Videocall und Telefon. Sie haben während des ganzen Projekts eine feste Ansprechperson, die beide Sprachen versteht.",
+            "Für das Erstgespräch, Workshops oder Fotoaufnahmen kommen wir gerne zu Ihnen, ob in die Altstadt oder ins Bözingenfeld. Zwischendurch arbeiten wir effizient per Videocall und WhatsApp. Sie haben während des ganzen Projekts eine feste Ansprechperson, die beide Sprachen versteht.",
             "Jedes Projekt startet mit einer kostenlosen Erstberatung und einer unverbindlichen Offerte. Danach entwickeln wir Struktur, Texte und Design gemeinsam mit Ihnen und zeigen Entwürfe früh. Nach dem Launch kümmern wir uns auf Wunsch um Wartung, Hosting, Google Ads und laufende Optimierung. So haben Bieler KMU eine persönliche Webagentur, ohne den Aufwand und Overhead einer Grossagentur.",
           ],
         },
@@ -120,7 +120,7 @@ export const biel: City = {
         {
           h2: "Personnel, sans la lourdeur d'une grande agence",
           paragraphs: [
-            "Pour le premier entretien, un atelier ou une séance photo, nous venons volontiers chez vous, que ce soit dans la vieille ville ou aux Champs-de-Boujean. Le reste du temps, nous travaillons efficacement par visioconférence et par téléphone. Vous avez un seul interlocuteur du début à la fin, qui comprend les deux langues.",
+            "Pour le premier entretien, un atelier ou une séance photo, nous venons volontiers chez vous, que ce soit dans la vieille ville ou aux Champs-de-Boujean. Le reste du temps, nous travaillons efficacement par visioconférence et par WhatsApp. Vous avez un seul interlocuteur du début à la fin, qui comprend les deux langues.",
             "Chaque projet commence par un premier conseil gratuit et une offre sans engagement. Nous élaborons ensuite avec vous la structure, les textes et le design, et vous montrons les maquettes très tôt. Après la mise en ligne, nous assurons sur demande la maintenance, l'hébergement, les campagnes Google Ads et l'optimisation continue. Une agence web à l'écoute des PME biennoises, sans frais de structure inutiles.",
           ],
         },

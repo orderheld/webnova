@@ -29,8 +29,8 @@ import { site } from "@/lib/site";
 const cityLabel = (locale: Locale, name: string) => `${locale === "de" ? "Webdesign" : "Site internet"} ${name}`;
 
 const regionsIntro = {
-  de: "Wir arbeiten für KMU in der ganzen Schweiz. Für jede Stadt haben wir eine eigene Seite mit lokalen Besonderheiten, typischen Branchen und den Leistungen, die dort am meisten gefragt sind, von der neuen Webseite über SEO bis zum Kassensystem. Jedes Projekt betreuen wir persönlich: per Videocall, am Telefon und bei Bedarf vor Ort. Zweisprachige Webseiten auf Deutsch und Französisch gehören für uns zum Alltag.",
-  fr: "Nous travaillons pour des PME dans toute la Suisse. Pour chaque ville, nous avons une page dédiée avec ses particularités locales, les secteurs typiques et les prestations les plus demandées, du nouveau site au système de caisse en passant par le référencement. Chaque projet est suivi personnellement : par visioconférence, par téléphone et sur place si nécessaire. Les sites bilingues en français et en allemand font partie de notre quotidien.",
+  de: "Wir arbeiten für KMU in der ganzen Schweiz. Für jede Stadt haben wir eine eigene Seite mit lokalen Besonderheiten, typischen Branchen und den Leistungen, die dort am meisten gefragt sind, von der neuen Webseite über SEO bis zum Kassensystem. Jedes Projekt betreuen wir persönlich: per Videocall, über WhatsApp und bei Bedarf vor Ort. Zweisprachige Webseiten auf Deutsch und Französisch gehören für uns zum Alltag.",
+  fr: "Nous travaillons pour des PME dans toute la Suisse. Pour chaque ville, nous avons une page dédiée avec ses particularités locales, les secteurs typiques et les prestations les plus demandées, du nouveau site au système de caisse en passant par le référencement. Chaque projet est suivi personnellement : par visioconférence, par WhatsApp et sur place si nécessaire. Les sites bilingues en français et en allemand font partie de notre quotidien.",
 };
 
 export function RegionsPage({ locale }: { locale: Locale }) {

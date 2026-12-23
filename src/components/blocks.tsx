@@ -4,7 +4,7 @@ import { photos } from "@/lib/photos";
 import type { Faq, Locale, Section } from "@/content/types";
 import { getDict } from "@/i18n/dict";
 import { hasRoute, href } from "@/lib/routes";
-import { site, whatsappLink } from "@/lib/site";
+import { whatsappLink } from "@/lib/site";
 import { ButtonLink } from "./button";
 import { Icon } from "./icons";
 
@@ -147,8 +147,8 @@ export function Prose({ sections, locale, anchors = false }: { sections: Section
 }
 
 const faqAsk = {
-  de: { q: "Ihre Frage ist nicht dabei?", a: "Rufen Sie uns an oder schreiben Sie uns. Wir antworten persönlich." },
-  fr: { q: "Votre question n'y est pas ?", a: "Appelez-nous ou écrivez-nous. Nous répondons personnellement." },
+  de: { q: "Ihre Frage ist nicht dabei?", a: "Schreiben Sie uns auf WhatsApp oder per E-Mail. Wir antworten persönlich." },
+  fr: { q: "Votre question n'y est pas ?", a: "Écrivez-nous sur WhatsApp ou par e-mail. Nous répondons personnellement." },
 };
 
 export function FaqList({ locale, faq, id }: { locale: Locale; faq: Faq[]; id?: string }) {
@@ -168,9 +168,6 @@ export function FaqList({ locale, faq, id }: { locale: Locale; faq: Faq[]; id?: 
               <p className="font-display text-[17px] font-semibold tracking-[-0.01em]">{t.q}</p>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{t.a}</p>
               <div className="mt-4 flex flex-col gap-2 text-[15px]">
-                <a href={site.phoneHref} className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
-                  <Icon name="phone" className="h-4 w-4 text-bright" /> {site.phone}
-                </a>
                 <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-medium text-accent hover:text-bright">
                   <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
                 </a>
@@ -262,7 +259,7 @@ export function CtaBand({ locale }: { locale: Locale }) {
   );
 }
 
-/** Sidebar call to action on content pages: framed panel with a Schieferblau top rule, trust facts and the phone line. */
+/** Sidebar call to action on content pages: framed panel with a Schieferblau top rule, trust facts and WhatsApp. */
 export function CtaCard({ locale, title, text }: { locale: Locale; title: string; text?: string }) {
   const d = getDict(locale);
   return (
@@ -276,8 +273,8 @@ export function CtaCard({ locale, title, text }: { locale: Locale; title: string
       <ButtonLink href={href(locale, "request")} className="mt-7 w-full">
         {d.nav.cta}
       </ButtonLink>
-      <a href={site.phoneHref} className="mt-3 flex min-h-11 items-center justify-center gap-2 text-[15px] text-ink-soft transition-colors hover:text-accent">
-        <Icon name="phone" className="h-4 w-4 text-bright" /> {site.phone}
+      <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" className="mt-3 flex min-h-11 items-center justify-center gap-2 text-[15px] text-ink-soft transition-colors hover:text-accent">
+        <Icon name="chat" className="h-4 w-4 text-bright" /> WhatsApp
       </a>
       <div className="mt-5 border-t border-line pt-5">
         <ContactPerson locale={locale} />
@@ -335,8 +332,8 @@ export function CardLink({
 }
 
 const ctaText = {
-  de: { call: "Anrufen", note: `Erstgespräch kostenlos · Antwort innert eines Arbeitstages · ${site.phone}` },
-  fr: { call: "Appeler", note: `Premier entretien gratuit · réponse sous un jour ouvrable · ${site.phone}` },
+  de: { note: "Erstgespräch kostenlos · Antwort innert eines Arbeitstages" },
+  fr: { note: "Premier entretien gratuit · réponse sous un jour ouvrable" },
 };
 
 /** The one consistent pair of next steps: "Projekt anfragen" (form) and the free first call (phone). */
@@ -352,15 +349,8 @@ export function HeroCtas({ locale, dark = true, note = false, className = "" }: 
         <ButtonLink href={whatsappLink(locale)} variant={dark ? "ghostLight" : "ghost"} arrow={false} icon="chat">
           WhatsApp
         </ButtonLink>
-        <ButtonLink href={site.phoneHref} variant={dark ? "ghostLight" : "ghost"} arrow={false} icon="phone">
-          {t.call}
-        </ButtonLink>
       </div>
       {note && <p className={`mt-4 text-[13.5px] ${dark ? "text-white/55" : "text-muted"}`}>{t.note}</p>}
     </div>
   );
-}
-
-export function callLabel(locale: Locale) {
-  return ctaText[locale].call;
 }

@@ -10,7 +10,7 @@ import type { Locale } from "@/content/types";
 import { getDict } from "@/i18n/dict";
 import { getRoute, hasRoute, href } from "@/lib/routes";
 import { JsonLd, breadcrumbLd, faqLd, ogImageUrl, orgId } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { site, whatsappLink } from "@/lib/site";
 
 const fmtDate = (locale: Locale, iso: string) =>
   new Date(iso).toLocaleDateString(locale === "de" ? "de-CH" : "fr-CH", { day: "numeric", month: "long", year: "numeric" });
@@ -66,8 +66,8 @@ function InlineCta({ locale, title, text, check = false }: { locale: Locale; tit
             {gt[locale].midCheck}
           </ButtonLink>
         ) : (
-          <ButtonLink href={site.phoneHref} variant="ghost" arrow={false} icon="phone">
-            {site.phone}
+          <ButtonLink href={whatsappLink(locale)} variant="ghost" arrow={false} icon="chat">
+            WhatsApp
           </ButtonLink>
         )}
       </div>

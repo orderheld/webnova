@@ -66,7 +66,7 @@ export const defaultSettings: CompanySettings = {
   country: "CH",
   email: site.email,
   billingEmail: "buchhaltung@webnova.ch",
-  phone: site.phone,
+  phone: site.whatsappNumber,
   website: "webnova.ch",
   iban: "",
   bankName: "",

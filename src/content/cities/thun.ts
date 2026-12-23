@@ -43,7 +43,7 @@ export const thun: City = {
         {
           h2: "Ehrlich: so arbeiten wir mit Kunden in Thun",
           paragraphs: [
-            "Den grössten Teil der Zusammenarbeit erledigen wir effizient per Videocall, Telefon und E-Mail. Für den Projektstart, Workshops oder Fotoaufnahmen kommen wir gerne nach Thun. Dafür erhalten Sie eine feste Ansprechperson, direkte Kommunikation und eine Agentur, die sich auf Schweizer KMU konzentriert.",
+            "Den grössten Teil der Zusammenarbeit erledigen wir effizient per Videocall, WhatsApp und E-Mail. Für den Projektstart, Workshops oder Fotoaufnahmen kommen wir gerne nach Thun. Dafür erhalten Sie eine feste Ansprechperson, direkte Kommunikation und eine Agentur, die sich auf Schweizer KMU konzentriert.",
             "Jedes Projekt beginnt mit einer kostenlosen Erstberatung und einer unverbindlichen Offerte. Danach entwickeln wir Ihre Webseite in klaren Schritten und zeigen Ihnen Entwürfe früh. Nach dem Launch übernehmen wir auf Wunsch Wartung, Hosting, SEO und Werbekampagnen, etwa saisonale Google- oder Meta-Kampagnen für die Sommersaison am See oder für besondere Anlässe in der Region.",
           ],
         },
@@ -51,7 +51,7 @@ export const thun: City = {
       faq: [
         {
           q: "Kommen Sie für Termine nach Thun?",
-          a: "Ja, für wichtige Termine wie den Projektstart oder Fotos kommen wir gerne vorbei. Laufende Abstimmungen führen wir effizient per Videocall oder Telefon.",
+          a: "Ja, für wichtige Termine wie den Projektstart oder Fotos kommen wir gerne vorbei. Laufende Abstimmungen führen wir effizient per Videocall oder WhatsApp.",
         },
         {
           q: "Erstellen Sie mehrsprachige Webseiten für Tourismusbetriebe?",
@@ -98,7 +98,7 @@ export const thun: City = {
         {
           h2: "En toute transparence : notre façon de travailler",
           paragraphs: [
-            "L'essentiel de la collaboration se fait efficacement par visioconférence, téléphone et e-mail. Pour le lancement, un atelier ou des photos, nous venons volontiers à Thoune. Vous bénéficiez d'un interlocuteur fixe, d'une communication directe et d'une agence centrée sur les PME suisses.",
+            "L'essentiel de la collaboration se fait efficacement par visioconférence, WhatsApp et e-mail. Pour le lancement, un atelier ou des photos, nous venons volontiers à Thoune. Vous bénéficiez d'un interlocuteur fixe, d'une communication directe et d'une agence centrée sur les PME suisses.",
             "Chaque projet commence par un premier conseil gratuit et une offre sans engagement. Nous développons ensuite votre site par étapes et vous montrons les maquettes rapidement. Après la mise en ligne, nous assurons sur demande la maintenance, l'hébergement, le référencement et des campagnes saisonnières sur Google ou Meta pour la haute saison au bord du lac.",
           ],
         },
@@ -106,7 +106,7 @@ export const thun: City = {
       faq: [
         {
           q: "Venez-vous à Thoune pour les rendez-vous ?",
-          a: "Oui, pour les étapes importantes comme le lancement ou les photos. Les échanges courants se font efficacement par visioconférence ou par téléphone.",
+          a: "Oui, pour les étapes importantes comme le lancement ou les photos. Les échanges courants se font efficacement par visioconférence ou par WhatsApp.",
         },
         {
           q: "Réalisez-vous des sites multilingues pour le tourisme ?",

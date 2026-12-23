@@ -25,7 +25,7 @@ export const zuerich: City = {
           h2: "Warum Webnova für Zürcher KMU?",
           paragraphs: [
             "In Zürich gibt es unzählige Webagenturen, viele davon auf grosse Unternehmen und Konzernbudgets ausgerichtet. Kleine und mittlere Unternehmen fühlen sich dort oft wie ein Nebenprojekt: wechselnde Ansprechpartner, lange Abstimmungsrunden, Stunden für Koordination statt Umsetzung. Wir sind bewusst anders aufgestellt. Bei Webnova sprechen Sie direkt mit den Menschen, die Ihre Webseite konzipieren, gestalten und programmieren.",
-            "Die Zusammenarbeit läuft grösstenteils effizient per Videocall, Telefon und gemeinsamen Online-Dokumenten. Für den Projektstart, Workshops oder Fotoaufnahmen kommen wir gerne nach Zürich. So erhalten Sie persönliche Betreuung, ohne dass Sie den Overhead einer grossen Stadtagentur mitfinanzieren.",
+            "Die Zusammenarbeit läuft grösstenteils effizient per Videocall, WhatsApp und gemeinsamen Online-Dokumenten. Für den Projektstart, Workshops oder Fotoaufnahmen kommen wir gerne nach Zürich. So erhalten Sie persönliche Betreuung, ohne dass Sie den Overhead einer grossen Stadtagentur mitfinanzieren.",
           ],
         },
         {
@@ -80,7 +80,7 @@ export const zuerich: City = {
           h2: "Pourquoi Webnova pour les PME zurichoises ?",
           paragraphs: [
             "Zurich compte un très grand nombre d'agences web, souvent orientées vers les grandes entreprises et leurs budgets. Les PME s'y sentent parfois reléguées au second plan : interlocuteurs qui changent, longues boucles de validation, heures facturées pour la coordination plutôt que pour le travail. Chez Webnova, vous échangez directement avec les personnes qui conçoivent, dessinent et développent votre site.",
-            "La collaboration se déroule en grande partie en visioconférence, par téléphone et avec des documents partagés. Pour le lancement, un atelier ou des photos, nous venons à Zurich. Vous profitez d'un suivi personnel sans financer la structure d'une grande agence urbaine.",
+            "La collaboration se déroule en grande partie en visioconférence, par WhatsApp et avec des documents partagés. Pour le lancement, un atelier ou des photos, nous venons à Zurich. Vous profitez d'un suivi personnel sans financer la structure d'une grande agence urbaine.",
           ],
         },
         {

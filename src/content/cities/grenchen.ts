@@ -43,7 +43,7 @@ export const grenchen: City = {
         {
           h2: "So arbeiten wir mit Ihnen in Grenchen",
           paragraphs: [
-            "Am Anfang steht eine kostenlose Erstberatung, gerne bei Ihnen im Betrieb oder bei uns im Büro. Wir schauen uns Ihre bestehende Webseite an, besprechen Ziele und Zeitplan und erstellen danach eine unverbindliche Offerte. Während des Projekts sehen Sie Entwürfe früh, geben Feedback und wissen jederzeit, woran wir gerade arbeiten. Fragen klären wir am Telefon unter +41 32 543 80 96 oder direkt bei einem Kaffee.",
+            "Am Anfang steht eine kostenlose Erstberatung, gerne bei Ihnen im Betrieb oder bei uns im Büro. Wir schauen uns Ihre bestehende Webseite an, besprechen Ziele und Zeitplan und erstellen danach eine unverbindliche Offerte. Während des Projekts sehen Sie Entwürfe früh, geben Feedback und wissen jederzeit, woran wir gerade arbeiten. Fragen klären wir per WhatsApp oder direkt bei einem Kaffee.",
             "Nach dem Launch bleiben wir erreichbar. Wir übernehmen auf Wunsch Wartung, Updates und Hosting, optimieren Ihre Sichtbarkeit bei Google und betreuen Werbekampagnen auf Google und Meta. Weil wir in Grenchen sitzen, kommen wir auch gerne vorbei, etwa für Fotos, eine Schulung im Content-Management oder die Einrichtung eines Kassensystems. Eine Agentur, die Sie kennen und die Sie kennt.",
           ],
         },
@@ -64,7 +64,7 @@ export const grenchen: City = {
       faq: [
         {
           q: "Wo befindet sich Webnova in Grenchen?",
-          a: "Unser Büro liegt an der Bettlachstrasse 45, 2540 Grenchen. Termine vereinbaren Sie am einfachsten per Telefon oder über kontakt@webnova.ch. Wir kommen auch gerne zu Ihnen in den Betrieb.",
+          a: "Unser Büro liegt an der Bettlachstrasse 45, 2540 Grenchen. Termine vereinbaren Sie am einfachsten per WhatsApp oder über kontakt@webnova.ch. Wir kommen auch gerne zu Ihnen in den Betrieb.",
         },
         {
           q: "Arbeiten Sie auch für kleine Betriebe in Grenchen?",
@@ -123,7 +123,7 @@ export const grenchen: City = {
         {
           h2: "Notre façon de travailler avec vous",
           paragraphs: [
-            "Tout commence par un premier conseil gratuit, dans votre entreprise ou dans notre bureau. Nous analysons votre site actuel, discutons de vos objectifs et du calendrier, puis vous remettons une offre sans engagement. Pendant le projet, vous voyez les maquettes tôt, vous donnez votre avis et vous savez toujours où nous en sommes. Nous répondons volontiers en français, par téléphone au +41 32 543 80 96.",
+            "Tout commence par un premier conseil gratuit, dans votre entreprise ou dans notre bureau. Nous analysons votre site actuel, discutons de vos objectifs et du calendrier, puis vous remettons une offre sans engagement. Pendant le projet, vous voyez les maquettes tôt, vous donnez votre avis et vous savez toujours où nous en sommes. Nous répondons volontiers en français, par WhatsApp ou par e-mail.",
             "Après la mise en ligne, nous restons à vos côtés. Sur demande, nous assurons la maintenance, les mises à jour et l'hébergement, nous améliorons votre visibilité sur Google et gérons vos campagnes Google et Meta. Comme nous sommes à Granges, nous passons aussi volontiers chez vous pour des photos, une formation au système de gestion de contenu ou l'installation d'une caisse.",
           ],
         },
@@ -144,7 +144,7 @@ export const grenchen: City = {
       faq: [
         {
           q: "Où se trouve Webnova à Granges ?",
-          a: "Notre bureau est situé à la Bettlachstrasse 45, 2540 Grenchen (Granges). Le plus simple est de fixer un rendez-vous par téléphone ou par e-mail à kontakt@webnova.ch. Nous nous déplaçons aussi volontiers chez vous.",
+          a: "Notre bureau est situé à la Bettlachstrasse 45, 2540 Grenchen (Granges). Le plus simple est de fixer un rendez-vous par WhatsApp ou par e-mail à kontakt@webnova.ch. Nous nous déplaçons aussi volontiers chez vous.",
         },
         {
           q: "Pouvez-vous réaliser un site bilingue allemand-français ?",

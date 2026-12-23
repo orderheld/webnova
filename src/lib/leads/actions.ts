@@ -171,8 +171,8 @@ export async function submitLead(input: LeadInput): Promise<{ ok: boolean }> {
     subject: fr ? "Votre demande chez Webnova" : "Ihre Anfrage bei Webnova",
     html: mailLayout(
       fr
-        ? `<p>Bonjour ${escapeHtml(fullName)},</p><p>Merci pour votre demande. Nous avons bien reçu vos informations et vous contactons personnellement dans un délai d'un jour ouvrable.</p><p>Pour toute question urgente, vous pouvez nous joindre au <a href="${site.phoneHref}">${site.phone}</a>.</p><p>Meilleures salutations<br><strong style="color:${mailColors.ink}">Ferhat Demir</strong><br>Webnova</p>`
-        : `<p>Guten Tag ${escapeHtml(fullName)}</p><p>Vielen Dank für Ihre Anfrage. Wir haben Ihre Angaben erhalten und melden uns innert eines Arbeitstages persönlich bei Ihnen.</p><p>Bei dringenden Fragen erreichen Sie uns unter <a href="${site.phoneHref}">${site.phone}</a>.</p><p>Freundliche Grüsse<br><strong style="color:${mailColors.ink}">Ferhat Demir</strong><br>Webnova</p>`,
+        ? `<p>Bonjour ${escapeHtml(fullName)},</p><p>Merci pour votre demande. Nous avons bien reçu vos informations et vous contactons personnellement dans un délai d'un jour ouvrable.</p><p>Pour toute question urgente, écrivez-nous sur <a href="${site.whatsappHref}">WhatsApp</a>.</p><p>Meilleures salutations<br><strong style="color:${mailColors.ink}">Ferhat Demir</strong><br>Webnova</p>`
+        : `<p>Guten Tag ${escapeHtml(fullName)}</p><p>Vielen Dank für Ihre Anfrage. Wir haben Ihre Angaben erhalten und melden uns innert eines Arbeitstages persönlich bei Ihnen.</p><p>Bei dringenden Fragen schreiben Sie uns auf <a href="${site.whatsappHref}">WhatsApp</a>.</p><p>Freundliche Grüsse<br><strong style="color:${mailColors.ink}">Ferhat Demir</strong><br>Webnova</p>`,
     ),
   });
 

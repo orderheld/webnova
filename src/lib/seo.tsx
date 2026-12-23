@@ -81,14 +81,13 @@ export function organizationLd(locale: Locale, areaServed: string[]) {
     founder: { "@type": "Person", name: "Ferhat Demir" },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: site.phone,
       email: site.email,
+      url: site.whatsappHref,
       contactType: "customer service",
       availableLanguage: ["German", "French"],
       areaServed: "CH",
     },
     email: site.email,
-    telephone: site.phone,
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.street,
