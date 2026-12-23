@@ -54,7 +54,13 @@ export const site = {
     maps: "https://maps.google.com/?cid=350473176621825350", // "In Google Maps öffnen" link of the business profile (maps.app.goo.gl/... or ?cid=...)
     review: "https://g.page/r/CUa92Et_Id0EEBM/review", // review short link from the profile (g.page/r/.../review)
   },
-  directories: [] as string[], // local.ch entry, Apple Maps link, ...
+  // Own business entries in Swiss directories (found via Google 2026-12-23), output as sameAs in JSON-LD.
+  directories: [
+    "https://www.local.ch/de/d/grenchen/2540/webnova-solutions-f-demir-nKpRYEIJTnRn6ibrllJDPw",
+    "https://search.ch/tel/grenchen/bettlachstrasse-45/webnova-solutions-f-demir",
+    "https://www.moneyhouse.ch/de/company/webnova-solutions-f-demir-12512502461",
+    "https://www.help.ch/firma/CHE-439.891.660/webnova-solutions-f-demir-grenchen",
+  ] as string[],
   // Office hours as in the Google Business Profile (Ferhat, 2026-10-08). Sunday closed.
   openingHours: [
     { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "18:00" },

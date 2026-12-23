@@ -1,4 +1,5 @@
 import type { City } from "../types";
+import { prices } from "../pricing";
 
 export const solothurn: City = {
   key: "solothurn",
@@ -203,6 +204,10 @@ export const solothurn: City = {
       ],
       faq: [
         {
+          q: "Was kostet SEO in Solothurn?",
+          a: `Das hängt vom Ausgangspunkt ab. Für Webseiten von Webnova gibt es die laufende Optimierung im Paket Hosting + SEO für ${prices.hostingSeo} pro Monat. Die Einrichtung des Google-Unternehmensprofils kostet ab ${prices.gbpSetup}, die Betreuung ${prices.gbpMonthly} pro Monat. Für bestehende Webseiten anderer Anbieter erhalten Sie nach der kostenlosen Erstberatung eine Offerte. Alle Preise exkl. MWST.`,
+        },
+        {
           q: "Lohnt sich SEO für ein Restaurant in Solothurn?",
           a: "Ja. Viele Gäste entscheiden über Google Maps, wo sie essen. Ein optimiertes Unternehmensprofil mit guten Fotos und Bewertungen bringt oft direkt mehr Reservationen.",
         },
@@ -268,6 +273,10 @@ export const solothurn: City = {
         },
       ],
       faq: [
+        {
+          q: "Combien coûte le référencement à Soleure ?",
+          a: `Cela dépend du point de départ. Pour les sites créés par Webnova, l'optimisation continue est comprise dans la formule Hébergement + SEO à ${prices.hostingSeo} par mois. La mise en place du profil d'entreprise Google coûte dès ${prices.gbpSetup}, son suivi ${prices.gbpMonthly} par mois. Pour un site existant d'un autre prestataire, vous recevez un devis après le premier entretien gratuit. Tous les prix hors TVA.`,
+        },
         {
           q: "Le référencement est-il utile pour un restaurant à Soleure ?",
           a: "Oui. De nombreux clients choisissent leur restaurant sur Google Maps. Un profil optimisé, avec de belles photos et de bons avis, se traduit souvent directement par plus de réservations.",

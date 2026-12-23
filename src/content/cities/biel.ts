@@ -1,5 +1,5 @@
 import type { City } from "../types";
-import { fromPrice, packagePrice, packageSummary } from "../pricing";
+import { fromPrice, packagePrice, packageSummary, prices } from "../pricing";
 
 export const biel: City = {
   key: "biel",
@@ -212,6 +212,10 @@ export const biel: City = {
       ],
       faq: [
         {
+          q: "Was kostet SEO in Biel?",
+          a: `Das hängt vom Ausgangspunkt ab. Für Webseiten von Webnova gibt es die laufende Optimierung im Paket Hosting + SEO für ${prices.hostingSeo} pro Monat. Die Einrichtung des Google-Unternehmensprofils kostet ab ${prices.gbpSetup}, die Betreuung ${prices.gbpMonthly} pro Monat. Für bestehende Webseiten anderer Anbieter erhalten Sie nach der kostenlosen Erstberatung eine Offerte. Alle Preise exkl. MWST.`,
+        },
+        {
           q: "Muss ich meine Webseite für SEO in Biel zweisprachig machen?",
           a: "Es ist nicht Pflicht, aber sehr empfehlenswert. Mit zwei Sprachversionen werden Sie bei deutschen und französischen Suchen gefunden und erreichen deutlich mehr potenzielle Kunden in der Region.",
         },
@@ -221,7 +225,7 @@ export const biel: City = {
         },
         {
           q: "Wie messen Sie den Erfolg?",
-          a: "Wir verfolgen Rankings, Besuche, Anrufe und Anfragen über Google Search Console, Analytics und das Unternehmensprofil. Sie erhalten regelmässig einen kurzen, verständlichen Bericht.",
+          a: "Wir verfolgen Rankings, Besuche, Anrufe und Anfragen über die Google Search Console, eine cookielose Besucherstatistik und das Unternehmensprofil. Sie erhalten regelmässig einen kurzen, verständlichen Bericht.",
         },
         {
           q: "Sollen Ortsnamen auf Deutsch und Französisch vorkommen?",
@@ -278,6 +282,10 @@ export const biel: City = {
       ],
       faq: [
         {
+          q: "Combien coûte le référencement à Bienne ?",
+          a: `Cela dépend du point de départ. Pour les sites créés par Webnova, l'optimisation continue est comprise dans la formule Hébergement + SEO à ${prices.hostingSeo} par mois. La mise en place du profil d'entreprise Google coûte dès ${prices.gbpSetup}, son suivi ${prices.gbpMonthly} par mois. Pour un site existant d'un autre prestataire, vous recevez un devis après le premier entretien gratuit. Tous les prix hors TVA.`,
+        },
+        {
           q: "Mon site doit-il être bilingue pour bien se positionner à Bienne ?",
           a: "Ce n'est pas obligatoire, mais fortement recommandé. Avec deux versions linguistiques, vous apparaissez dans les recherches en français et en allemand et touchez beaucoup plus de clients potentiels.",
         },
@@ -287,7 +295,7 @@ export const biel: City = {
         },
         {
           q: "Comment mesurez-vous les résultats ?",
-          a: "Nous suivons les positions, les visites, les appels et les demandes via Google Search Console, Analytics et le profil d'entreprise. Vous recevez un rapport court et compréhensible à intervalles réguliers.",
+          a: "Nous suivons les positions, les visites, les appels et les demandes via Google Search Console, une statistique de visites sans cookies et le profil d'entreprise. Vous recevez un rapport court et compréhensible à intervalles réguliers.",
         },
         {
           q: "Faut-il mentionner les noms de lieux en français et en allemand ?",
