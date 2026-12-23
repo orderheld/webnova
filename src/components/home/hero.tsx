@@ -43,14 +43,14 @@ export function StudioHero({ locale }: { locale: Locale }) {
   const mob = shots("winterpost");
   return (
     <section aria-labelledby="home-h1" className="stage-night bg-noise relative isolate overflow-hidden text-white">
-      <div className="container-x grid items-center gap-14 pb-20 pt-28 md:pt-36 lg:grid-cols-12 lg:gap-10 lg:pb-28 lg:pt-40">
+      <div className="container-x grid items-center gap-14 pb-20 pt-24 md:pt-36 lg:grid-cols-12 lg:gap-10 lg:pb-28 lg:pt-40">
         <div className="lg:col-span-6 xl:col-span-6">
           <p className="hero-in text-[13px] font-medium uppercase tracking-[0.16em] text-accent-light [--d:0ms]">{c.eyebrow}</p>
-          <h1 id="home-h1" className="display-xl hero-in mt-6 text-balance [--d:80ms]">
+          <h1 id="home-h1" className="display-xl hero-in mt-4 sm:mt-6 text-balance [--d:80ms]">
             {c.h1}
           </h1>
-          <p className="hero-in mt-7 max-w-[34rem] text-[17px] leading-relaxed text-white/75 [--d:160ms] md:text-[18.5px]">{c.lead(chf(packagePrice("starter")))}</p>
-          <div className="hero-in mt-10 flex flex-wrap items-center gap-3 [--d:240ms]">
+          <p className="hero-in mt-5 max-w-[34rem] text-[16px] sm:mt-7 sm:text-[17px] leading-relaxed text-white/75 [--d:160ms] md:text-[18.5px]">{c.lead(chf(packagePrice("starter")))}</p>
+          <div className="hero-in mt-7 flex flex-wrap sm:mt-10 items-center gap-3 [--d:240ms]">
             <Link
               href={href(locale, "request")}
               className="group inline-flex min-h-13 items-center gap-3 rounded-full bg-white px-7 text-[16px] font-semibold text-accent shadow-[0_18px_40px_-18px_rgb(0_0_0/0.6)] transition-colors hover:bg-bright-soft"
