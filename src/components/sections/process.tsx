@@ -16,30 +16,25 @@ export function ProcessSection({ locale, steps, title, lead, id }: { locale: Loc
   const s = structure[locale];
   const list = steps?.length ? steps : d.home.process;
   const cols = list.length === 4 ? "lg:grid-cols-4" : list.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-5";
+  // Redesign 2026-12: numbered steps on hairlines, the same as on the home page.
   return (
-    <section id={id} className="stage-accent section-y scroll-mt-20 text-white">
+    <section id={id} className="section-y scroll-mt-20">
       <div className="container-x">
-        <SectionHead dark eyebrow={s.processEyebrow} title={title ?? (list.length === 5 ? s.processTitle : d.home.processTitle)} lead={lead ?? s.processLead} />
-        <p className="mb-8 text-[14px] text-white/60">{metaText[locale](list.length)}</p>
-        <ol className={`relative grid gap-4 sm:grid-cols-2 ${cols}`}>
-          <span aria-hidden="true" className="absolute left-6 right-6 top-[1.85rem] hidden h-[2px] rounded bg-linear-to-r from-white/70 via-accent-light/50 to-white/10 lg:block" />
+        <SectionHead eyebrow={s.processEyebrow} title={title ?? (list.length === 5 ? s.processTitle : d.home.processTitle)} lead={lead ?? s.processLead} />
+        <p className="-mt-6 mb-10 text-[14px] text-muted">{metaText[locale](list.length)}</p>
+        <ol className={`grid sm:grid-cols-2 ${cols}`}>
           {list.map((p, n) => (
-            <li key={p.title} className="relative">
-              <span className="relative z-10 grid h-14 w-14 place-items-center rounded-2xl bg-white font-display text-[18px] font-semibold tabular-nums text-accent shadow-[0_12px_24px_-12px_rgb(10_22_34/0.6)]">
-                {String(n + 1).padStart(2, "0")}
-              </span>
-              <div className="card-glass mt-4 p-5">
-                <h3 className="font-display text-[18px] font-semibold leading-[1.3]">{p.title}</h3>
-                <p className="mt-2 text-[14.5px] leading-relaxed text-white/75">{p.text}</p>
-              </div>
+            <li key={p.title} className="reveal relative border-t-2 border-line pb-8 pt-6 sm:pr-6">
+              <span aria-hidden="true" className="absolute -top-[2px] left-0 h-[2px] w-12 bg-accent" />
+              <span className="font-display text-[clamp(2.5rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.03em] text-accent/20">{String(n + 1).padStart(2, "0")}</span>
+              <h3 className="mt-4 font-display text-[19px] font-semibold leading-[1.3]">{p.title}</h3>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{p.text}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <ButtonLink href={href(locale, "request")} variant="accent">
-            {d.nav.cta}
-          </ButtonLink>
-          <span className="text-[14px] text-white/65">{d.common.free}</span>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <ButtonLink href={href(locale, "request")}>{d.nav.cta}</ButtonLink>
+          <span className="text-[14px] text-muted">{d.common.free}</span>
         </div>
       </div>
     </section>

@@ -8,6 +8,5 @@ export { LocationsSection } from "./locations";
 export { NextSteps } from "./next-steps";
 export { ProblemsSection } from "./problems";
 export { ProcessSection } from "./process";
-export { ReferencesSection, hasProjects } from "./references";
 export { ServicesGrid } from "./services-grid";
 export { TrustFacts } from "./trust";

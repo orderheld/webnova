@@ -38,12 +38,14 @@ export function BenefitsSection({
             )}
           </div>
         </div>
-        <ol className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+        <ol className="border-t border-white/15 lg:col-span-7">
           {items.map((w, n) => (
-            <li key={w.title} className="card-glass reveal p-6">
-              <span className="grid h-10 w-10 place-items-center rounded-xl bg-white font-display text-[14px] font-semibold tabular-nums text-accent">{String(n + 1).padStart(2, "0")}</span>
-              <h3 className="mt-5 font-display text-[19px] font-semibold leading-[1.3]">{w.title}</h3>
-              <p className="mt-2.5 text-[15px] leading-relaxed text-white/70">{w.text}</p>
+            <li key={w.title} className="reveal grid grid-cols-[2.75rem_1fr] gap-x-4 border-b border-white/10 py-7">
+              <span className="pt-1 font-display text-[15px] font-semibold tabular-nums text-accent-light">{String(n + 1).padStart(2, "0")}</span>
+              <div>
+                <h3 className="font-display text-[20px] font-semibold leading-[1.3] tracking-[-0.01em]">{w.title}</h3>
+                <p className="mt-2.5 max-w-xl text-[15px] leading-relaxed text-white/70">{w.text}</p>
+              </div>
             </li>
           ))}
         </ol>

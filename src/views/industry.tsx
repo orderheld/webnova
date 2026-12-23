@@ -35,7 +35,7 @@ export function IndustriesPage({ locale, focus }: { locale: Locale; focus: "indu
   const crumbs = [{ name: d.common.home, url: href(locale, "home") }, { name: self, url: href(locale, focus) }];
 
   const industryGrid = (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       {industries.map((i) => (
         <CardLink
           key={i.key}
@@ -45,13 +45,13 @@ export function IndustriesPage({ locale, focus }: { locale: Locale; focus: "indu
           text={i.content[locale].needsLead}
         />
       ))}
-      <div className="reveal flex flex-col justify-between gap-8 rounded-2xl bg-accent p-7 text-white sm:col-span-2">
+      <div className="reveal flex flex-col justify-between gap-6 border-t-2 border-accent pt-6 sm:col-span-2">
         <div>
           <h3 className="font-display text-[clamp(1.5rem,2.4vw,1.9rem)] font-semibold leading-tight tracking-[-0.015em]">{u.otherTitle}</h3>
-          <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-white/75">{u.otherText}</p>
+          <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-ink-soft">{u.otherText}</p>
         </div>
         <div>
-          <ButtonLink href={href(locale, "request")} variant="accent">
+          <ButtonLink href={href(locale, "request")}>
             {d.nav.cta}
           </ButtonLink>
         </div>
@@ -59,7 +59,7 @@ export function IndustriesPage({ locale, focus }: { locale: Locale; focus: "indu
     </div>
   );
   const problemGrid = (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       {problems.map((p) => (
         <CardLink
           key={p.key}
@@ -286,7 +286,7 @@ export function ProblemPage({ locale, problemKey }: { locale: Locale; problemKey
       <section className="container-x py-20 md:py-28">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="kicker mb-6">{u.causesEyebrow}</p>
+            <p className="eyebrow mb-6">{u.causesEyebrow}</p>
             <h2 className="h-section">{c.causesTitle}</h2>
             <div className="mt-10">
               <CheckCard title={c.symptomsTitle} items={c.symptoms} locale={locale} numbered />
@@ -294,7 +294,7 @@ export function ProblemPage({ locale, problemKey }: { locale: Locale; problemKey
           </div>
           <ol className="lg:col-span-6 lg:col-start-7">
             {c.causes.map((w, n) => (
-              <li key={n} className="card-soft reveal mb-3 grid grid-cols-[3rem_1fr] gap-4 p-6">
+              <li key={n} className="reveal grid grid-cols-[3rem_1fr] gap-4 border-t border-ink/15 py-7">
                 <span className="num-tile">{String(n + 1).padStart(2, "0")}</span>
                 <div>
                   <h3 className="text-[20px] font-semibold tracking-tight">{w.title}</h3>
@@ -369,7 +369,7 @@ function industryArt(key: string, locale: Locale) {
 function CheckCard({ title, items, locale, numbered = false }: { title: string; items: string[]; locale: Locale; numbered?: boolean }) {
   const d = getDict(locale);
   return (
-    <div className="rounded-3xl bg-surface p-7 text-ink shadow-lift ring-1 ring-line sm:p-8">
+    <div className="border-y border-ink/15 py-7 text-ink">
       <p className="label mb-6">{title}</p>
       <ul className="space-y-4 text-[16px] leading-snug text-ink-soft">
         {items.map((t, n) => (
@@ -377,19 +377,17 @@ function CheckCard({ title, items, locale, numbered = false }: { title: string; 
             {numbered ? (
               <span className="w-7 shrink-0 pt-0.5 font-display text-[14px] font-semibold text-bright">{String(n + 1).padStart(2, "0")}</span>
             ) : (
-              <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-white">
-                <Icon name="check" className="h-4 w-4" strokeWidth={2.6} />
-              </span>
+              <Icon name="check" className="mt-0.5 h-5 w-5 shrink-0 text-bright" strokeWidth={2.6} />
             )}
             <span className={numbered ? "" : "pt-0.5"}>{t}</span>
           </li>
         ))}
       </ul>
-      <div className="mt-8 border-t border-line pt-6">
-        <ButtonLink href={`#${FORM_ID}`} className="w-full">
+      <div className="mt-8">
+        <ButtonLink href={`#${FORM_ID}`}>
           {d.nav.cta}
         </ButtonLink>
-        <p className="mt-3 text-center text-[13px] text-muted">{d.common.free}</p>
+        <p className="mt-3 text-[13px] text-muted">{d.common.free}</p>
       </div>
     </div>
   );
@@ -400,17 +398,17 @@ function NightGrid({ eyebrow, title, lead, items, numbered = false }: { eyebrow:
     <section className="stage-night py-20 text-white md:py-28">
       <div className="container-x">
         <div className="mb-12 md:mb-16">
-          <p className="kicker-light mb-5">{eyebrow}</p>
+          <p className="eyebrow-light mb-5">{eyebrow}</p>
           <div className="grid gap-6 md:grid-cols-12 md:items-end">
             <h2 className="h-section md:col-span-8">{title}</h2>
             <p className="text-[16.5px] leading-relaxed text-white/70 md:col-span-4">{lead}</p>
           </div>
         </div>
-        <div className={`grid gap-4 sm:grid-cols-2 ${items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+        <div className={`grid gap-x-10 gap-y-10 sm:grid-cols-2 ${items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {items.map((it, n) => (
-            <div key={it.title} className="card-glass reveal flex flex-col p-6">
-              <span className="grid h-10 w-10 place-items-center rounded-xl bg-white font-display text-[14px] font-semibold tabular-nums text-accent">
-                {numbered ? String(n + 1).padStart(2, "0") : <Icon name="check" className="h-4 w-4" strokeWidth={2.8} />}
+            <div key={it.title} className="reveal flex flex-col border-t border-white/15 pt-6">
+              <span className="font-display text-[15px] font-semibold tabular-nums text-accent-light">
+                {numbered ? String(n + 1).padStart(2, "0") : <Icon name="check" className="h-5 w-5" strokeWidth={2.6} />}
               </span>
               <h3 className="mt-5 font-display text-[20px] font-semibold leading-snug tracking-[-0.01em]">{it.title}</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-white/65">{it.text}</p>
@@ -430,13 +428,13 @@ function ProseWithAside({ locale, sections, ctaTitle, ctaText }: { locale: Local
         <Prose sections={sections} locale={locale} />
       </div>
       <aside className="lg:col-span-4 lg:pt-14">
-        <div className="sticky top-28 overflow-hidden rounded-3xl bg-surface p-8 shadow-card ring-1 ring-line">
+        <div className="sticky top-28 border-t-2 border-accent pt-7">
           <h2 className="font-display text-[24px] font-semibold leading-[1.25]">{ctaTitle}</h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">{ctaText}</p>
-          <ButtonLink href={`#${FORM_ID}`} className="mt-8 w-full">
+          <ButtonLink href={`#${FORM_ID}`} className="mt-8">
             {d.nav.cta}
           </ButtonLink>
-          <p className="mt-4 text-center text-[13px] text-muted">{d.common.free}</p>
+          <p className="mt-4 text-[13px] text-muted">{d.common.free}</p>
         </div>
       </aside>
     </section>
@@ -450,7 +448,7 @@ function ServiceCards({ locale, keys }: { locale: Locale; keys: string[] }) {
   return (
     <section className="container-x py-20 md:py-28">
       <SectionHead eyebrow={u.servicesEyebrow} title={u.servicesTitle}>
-        <div className={`grid gap-4 sm:grid-cols-2 ${list.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+        <div className={`grid gap-x-10 gap-y-12 sm:grid-cols-2 ${list.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {list.map((s) => (
             <CardLink key={s.key} href={href(locale, `service:${s.key}`)} icon={s.icon} title={s.content[locale].navLabel} text={s.content[locale].lead} />
           ))}
@@ -472,7 +470,7 @@ function GuideCards({ locale, keys }: { locale: Locale; keys: string[] }) {
     // Always follows a padded white section and precedes the tinted FAQ, so it only needs bottom space.
     <section className="container-x pb-20 md:pb-28">
       <SectionHead eyebrow={u.guidesEyebrow} title={u.guidesTitle}>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
           {list.map((g) => (
             <CardLink
               key={g.key}
@@ -541,9 +539,7 @@ function FormSection({
           <ul className="mt-10 space-y-4 text-[15px] text-white/80">
             {d.lp.trust.map((t) => (
               <li key={t} className="flex items-center gap-3">
-                <span className="grid h-7 w-7 place-items-center rounded-full bg-white text-accent">
-                  <Icon name="check" className="h-4 w-4" strokeWidth={2.6} />
-                </span>
+                <Icon name="check" className="h-5 w-5 shrink-0 text-accent-light" strokeWidth={2.6} />
                 {t}
               </li>
             ))}

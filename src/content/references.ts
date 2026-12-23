@@ -192,6 +192,7 @@ const allReferences: Reference[] = [
     key: "anb-treuhand",
     name: "ANB Treuhand",
     domain: "anb-treuhand.ch",
+    image: "/referenzen/projekte/anb-treuhand-desktop.webp",
     teaserImage: "/referenzen/vorschau/treuhand.webp",
     colors: { bg: "#f5f6f5", fg: "#1c382a", accent: "#2d6a4f" },
     content: {
@@ -292,7 +293,58 @@ const allReferences: Reference[] = [
     },
   },
   {
+    key: "winterpost",
+    name: "Winter Post Solothurn",
+    domain: "winterpost.ch",
+    image: "/referenzen/projekte/winterpost-desktop.webp",
+    colors: { bg: "#14213d", fg: "#ffffff", accent: "#c8102e" },
+    content: {
+      de: {
+        industry: "Winterbar & Pop-up",
+        teaser: "Gastronomie · Saison-Webseite in vier Sprachen",
+        place: "Solothurn",
+        summary:
+          "Webseite für ein Winter-Pop-up auf dem Alten Postplatz in Solothurn: Countdown bis zur Eröffnung, Speise- und Getränkekarte mit Preisen, Öffnungszeiten mit Feiertagen, Events und Gruppenanfragen, auf Deutsch, Französisch, Italienisch und Englisch.",
+        scope: ["Webdesign DE/FR/IT/EN", "Speise- & Getränkekarte", "Öffnungszeiten & Events", "Gruppenanfragen", "Lokale SEO"],
+        challenge:
+          "Ein Winter-Pop-up hat nur wenige Wochen Saison. Die Webseite muss vor der Eröffnung Vorfreude wecken, während der Saison sofort zeigen, ob offen ist und was es kostet, und Firmen, Vereinen und Freundesgruppen einen einfachen Weg zur Reservation geben. Gäste kommen aus der ganzen Region und aus dem Ausland, also braucht es mehrere Sprachen.",
+        solution: [
+          "Wir haben einen Auftritt im Stil einer Winterpost gestaltet: Briefmarken, Luftpost-Streifen und Poststempel, dazu Visualisierungen des Winterdorfs. Vor der Eröffnung zählt ein Countdown die Tage, danach zeigt die Startseite die heutigen Öffnungszeiten.",
+          "Speise- und Getränkekarte stehen vollständig mit Preisen auf der Seite. Öffnungszeiten, besondere Zeiten über die Feiertage, Events und ein Rückblick sind gepflegt. Für Gruppen öffnet ein Klick eine vorbereitete E-Mail mit allen nötigen Angaben, darunter beantwortet eine FAQ die typischen Fragen. Alles gibt es auf Deutsch, Französisch, Italienisch und Englisch.",
+        ],
+        highlights: [
+          { title: "Countdown & Tagesstatus", text: "Vor der Eröffnung ein Countdown, während der Saison die heutigen Öffnungszeiten gleich auf der Startseite." },
+          { title: "Karte mit Preisen", text: "Speisen und Getränke vollständig mit Preisen, vegetarische Angebote markiert." },
+          { title: "Gruppenanfrage per E-Mail", text: "Ein Klick öffnet eine vorbereitete E-Mail mit Datum, Uhrzeit, Personenzahl und Anlass." },
+          { title: "Vier Sprachen", text: "Deutsch, Französisch, Italienisch und Englisch für Gäste aus der Region und Touristen." },
+        ],
+      },
+      fr: {
+        industry: "Bar d'hiver & pop-up",
+        teaser: "Restauration · Site saisonnier en quatre langues",
+        place: "Soleure",
+        summary:
+          "Site pour un pop-up d'hiver sur l'Alter Postplatz à Soleure : compte à rebours jusqu'à l'ouverture, carte des mets et boissons avec prix, horaires avec jours fériés, événements et demandes de groupe, en allemand, français, italien et anglais.",
+        scope: ["Webdesign DE/FR/IT/EN", "Carte mets & boissons", "Horaires & événements", "Demandes de groupe", "SEO local"],
+        challenge:
+          "Un pop-up d'hiver n'a que quelques semaines de saison. Le site doit susciter l'envie avant l'ouverture, montrer pendant la saison si c'est ouvert et ce que ça coûte, et offrir aux entreprises, sociétés et groupes d'amis un moyen simple de réserver. Les visiteurs viennent de toute la région et de l'étranger : il faut plusieurs langues.",
+        solution: [
+          "Nous avons conçu une présence dans l'esprit d'une poste d'hiver : timbres, bandes par avion et cachets, avec des visualisations du village d'hiver. Avant l'ouverture, un compte à rebours égrène les jours, ensuite la page d'accueil affiche les horaires du jour.",
+          "La carte des mets et des boissons figure en entier avec les prix. Horaires, horaires spéciaux des fêtes, événements et rétrospective sont tenus à jour. Pour les groupes, un clic ouvre un e-mail préparé avec toutes les informations utiles, et une FAQ répond aux questions courantes. Le tout en allemand, français, italien et anglais.",
+        ],
+        highlights: [
+          { title: "Compte à rebours & statut du jour", text: "Avant l'ouverture un compte à rebours, pendant la saison les horaires du jour directement sur la page d'accueil." },
+          { title: "Carte avec prix", text: "Mets et boissons au complet avec prix, offres végétariennes signalées." },
+          { title: "Demande de groupe par e-mail", text: "Un clic ouvre un e-mail préparé avec date, heure, nombre de personnes et occasion." },
+          { title: "Quatre langues", text: "Allemand, français, italien et anglais pour la clientèle régionale et les touristes." },
+        ],
+      },
+    },
+  },
+  {
     key: "kovali",
+    // Taken off the site 2026-12-23 (Ferhat: winterpost.ch in, kovali.ch and the Shopify shop out).
+    hidden: true,
     name: "KOVALI",
     domain: "kovali.ch",
     teaserImage: "/referenzen/vorschau/beratung.webp",
@@ -344,6 +396,7 @@ const allReferences: Reference[] = [
   },
   {
     key: "norela",
+    hidden: true,
     name: "NORELA",
     domain: "norela.ch",
     colors: { bg: "#ffffff", fg: "#111111", accent: "#111111" },
@@ -433,8 +486,8 @@ const allReferences: Reference[] = [
   },
 ];
 
-/** Order on the site (Ferhat, 2026-10-21). */
-const order = ["gyan-hair-salon", "dersut", "ava-catering", "anb-treuhand", "orderheld", "kovali", "norela"];
+/** Order on the site (Ferhat, 2026-10-21; 2026-12-23 winterpost in, KOVALI and NORELA out). */
+const order = ["gyan-hair-salon", "dersut", "ava-catering", "anb-treuhand", "winterpost", "orderheld"];
 
 /** Projects shown on the site. Hidden ones (SS Express) stay in the file for later. */
 export const references: Reference[] = allReferences

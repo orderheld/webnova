@@ -75,6 +75,11 @@ const nextConfig: NextConfig = {
       // Reference renamed to its real domain dersut.ch (2026-10-08)
       ["/de/referenzen/dersut-kaffee", "/de/referenzen/dersut"],
       ["/fr/references/dersut-kaffee", "/fr/references/dersut"],
+      // Projects taken off the site 2026-12-23 (KOVALI, NORELA) and the hidden SS Express lead to the overview.
+      ...["kovali", "norela", "ss-express"].flatMap((key): [string, string][] => [
+        [`/de/referenzen/${key}`, "/de/referenzen"],
+        [`/fr/references/${key}`, "/fr/references"],
+      ]),
       // Favicon file renamed when the PNG favicon was added (2026-10-08)
       ["/icon.svg", "/icon2.svg"],
     ];

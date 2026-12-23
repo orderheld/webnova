@@ -120,11 +120,11 @@ export function StandalonePageView({ locale, pageKey }: { locale: Locale; pageKe
 
       <section className="container-x pb-20">
         <h2 className="h-section mb-10 max-w-3xl">{c.stepsTitle}</h2>
-        <ol className={`grid gap-4 sm:grid-cols-2 ${c.steps.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+        <ol className={`grid gap-x-10 gap-y-12 sm:grid-cols-2 ${c.steps.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {c.steps.map((s, i) => (
-            <li key={s.title} className="card reveal p-7">
-              <span className="grid h-10 w-10 place-items-center rounded-full bg-accent font-display text-[15px] font-semibold text-white">{i + 1}</span>
-              <h3 className="mt-6 text-[19px] font-semibold tracking-tight">{s.title}</h3>
+            <li key={s.title} className="reveal border-t border-ink/15 pt-6">
+              <span className="block font-display text-[40px] font-semibold leading-none tracking-[-0.04em] text-ink/15 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="mt-5 font-display text-[19px] font-semibold tracking-[-0.01em]">{s.title}</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{s.text}</p>
             </li>
           ))}
@@ -161,7 +161,7 @@ export function StandalonePageView({ locale, pageKey }: { locale: Locale; pageKe
       {relGuides.length > 0 && (
         <section className="container-x pb-16">
           <h2 className="h-section mb-10">{t.moreGuides}</h2>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {relGuides.map((g) => (
               <CardLink key={g.key} href={href(locale, `guide:${g.key}`)} meta={`${g.readingMinutes} ${d.common.minutes}`} title={g.content[locale].h1} text={g.content[locale].lead} />
             ))}
@@ -172,7 +172,7 @@ export function StandalonePageView({ locale, pageKey }: { locale: Locale; pageKe
       {relServices.length > 0 && (
         <section className="container-x pb-20">
           <h2 className="h-section mb-10">{d.common.related}</h2>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {relServices.map((s) => (
               <CardLink key={s.key} href={href(locale, `service:${s.key}`)} icon={s.icon} title={s.content[locale].navLabel} text={s.content[locale].lead} />
             ))}

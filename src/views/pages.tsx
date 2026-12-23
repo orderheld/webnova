@@ -1,10 +1,11 @@
 import { ButtonLink } from "@/components/button";
-import Image from "next/image";
 import { ContactPerson, CtaBand, FeatureGrid, HeroCtas, PageHero, Prose, TrustList } from "@/components/blocks";
 import { Icon } from "@/components/icons";
 import { ContactList, PortraitCard } from "@/components/editorial";
 import { LeadForm } from "@/components/lead-form";
-import { ReferenceCard, ReferenceTeaserCard } from "@/components/reference-card";
+import { ReferenceTeaserCard } from "@/components/reference-card";
+import { Browser, Phone, shots } from "@/components/home/devices";
+import { WorkSection } from "@/components/home/work";
 import { references } from "@/content/references";
 import { legal } from "@/content/legal";
 import type { Locale } from "@/content/types";
@@ -32,14 +33,12 @@ export function AboutPage({ locale }: { locale: Locale }) {
           <Prose sections={d.pages.aboutSections} />
         </div>
         <aside className="lg:col-span-4">
-          <div className="card sticky top-28 p-8">
+          <div className="sticky top-28 border-t-2 border-accent pt-7">
             <ContactPerson locale={locale} />
             <ul className="mt-7 space-y-4 border-t border-line pt-7 text-[16px]">
               {d.home.why.map((w) => (
                 <li key={w.title} className="flex gap-3">
-                  <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-bright-soft text-bright">
-                    <Icon name="check" className="h-3 w-3" strokeWidth={3} />
-                  </span>
+                  <Icon name="check" className="mt-1 h-4 w-4 shrink-0 text-bright" strokeWidth={2.6} />
                   <span>{w.title}</span>
                 </li>
               ))}
@@ -83,15 +82,9 @@ export function ReferencesPage({ locale }: { locale: Locale }) {
         lead={d.pages.referencesLead}
         crumbs={[{ name: d.common.home, url: href(locale, "home") }, { name: d.nav.references }]}
       >
-        <div className="mt-10 flex flex-wrap gap-3">
-          <ButtonLink href={href(locale, "request")} variant="accent">{d.nav.cta}</ButtonLink>
-        </div>
+        <HeroCtas locale={locale} />
       </PageHero>
-      <section className="container-x relative z-10 -mt-10 grid gap-5 pb-24 md:grid-cols-2">
-        {references.map((r, i) => (
-          <ReferenceCard key={r.key} r={r} locale={locale} large priority={i < 2} />
-        ))}
-      </section>
+      <WorkSection locale={locale} layout="large" head={false} allLink={false} />
       <CtaBand locale={locale} />
     </>
   );
@@ -164,7 +157,6 @@ export function ReferencePage({ locale, refKey }: { locale: Locale; refKey: stri
     { name: d.nav.references, url: href(locale, "references") },
     { name: r.name, url },
   ];
-  const others = references.filter((x) => x.key !== r.key);
   return (
     <>
       <JsonLd data={breadcrumbLd(crumbs)} />
@@ -188,25 +180,18 @@ export function ReferencePage({ locale, refKey }: { locale: Locale; refKey: stri
         lead={c.summary}
         crumbs={[crumbs[0], crumbs[1], { name: r.name }]}
       />
-      <section className="container-x relative z-10 -mt-10">
-        <div className="overflow-hidden rounded-3xl border border-line bg-bg-2 p-3 pb-0 shadow-lift sm:p-5 sm:pb-0">
-          <div className="overflow-hidden rounded-t-[16px] border border-b-0 border-line bg-surface">
-            <div className="flex items-center gap-1.5 px-3.5 py-2.5">
-              <span className="h-2 w-2 rounded-full bg-line" />
-              <span className="h-2 w-2 rounded-full bg-line" />
-              <span className="h-2 w-2 rounded-full bg-line" />
-              <span className="ml-2 truncate rounded-full bg-bg-2 px-3 py-0.5 text-[11px] text-muted">{r.domain}</span>
-            </div>
-            <div className="relative aspect-[16/8]">
-              {r.image ? (
-                <Image src={r.image} alt={`${r.name}: ${c.industry}`} fill loading="eager" fetchPriority="high" sizes="(min-width: 1240px) 1180px, 100vw" className="object-cover object-top" />
-              ) : (
-                <div className="flex h-full flex-col items-center justify-center gap-3 px-6 text-center" style={{ background: r.colors.bg, color: r.colors.fg }}>
-                  <span className="h-1 w-12 rounded-full" style={{ background: r.colors.accent }} />
-                  <span className="font-display text-[clamp(2.4rem,6vw,4.5rem)] font-semibold leading-none tracking-[-0.015em]">{r.name}</span>
-                  <span className="text-[13px] uppercase tracking-[0.25em] opacity-60">{c.industry}</span>
-                </div>
-              )}
+      <section className="bg-bg-2">
+        <div className="container-x relative pb-20 pt-14 md:pb-28 md:pt-20">
+          <div className="relative pr-[10%] lg:pr-[14%]">
+            <Browser
+              src={shots(r.key).desktop}
+              alt={`${r.name} ${locale === "de" ? "auf dem Computer" : "sur ordinateur"}`}
+              domain={r.domain}
+              priority
+              sizes="(min-width: 1240px) 1000px, 90vw"
+            />
+            <div className="absolute -bottom-10 right-0 w-[20%] max-w-[210px]">
+              <Phone src={shots(r.key).mobile} alt={`${r.name} ${locale === "de" ? "auf dem Handy" : "sur mobile"}`} sizes="(min-width: 1024px) 210px, 20vw" />
             </div>
           </div>
         </div>
@@ -228,22 +213,20 @@ export function ReferencePage({ locale, refKey }: { locale: Locale; refKey: stri
           </div>
         </div>
         <aside className="lg:col-span-4">
-          <div className="card sticky top-28 p-8">
+          <div className="sticky top-28 border-t-2 border-accent pt-7">
             <p className="eyebrow">{t.scope}</p>
-            <ul className="mt-4 space-y-3">
+            <ul className="mt-4">
               {c.scope.map((s) => (
-                <li key={s} className="flex items-start gap-3 text-[15px]">
-                  <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-bright-soft text-bright">
-                    <Icon name="check" className="h-3 w-3" strokeWidth={3} />
-                  </span>
+                <li key={s} className="flex items-start gap-3 border-b border-ink/10 py-3 text-[15px]">
+                  <Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-bright" strokeWidth={2.6} />
                   {s}
                 </li>
               ))}
             </ul>
-            <ButtonLink href={href(locale, "request")} className="mt-8 w-full">
+            <ButtonLink href={href(locale, "request")} className="mt-8">
               {d.nav.cta}
             </ButtonLink>
-            <p className="mt-3 text-center text-[13px] text-muted">{d.common.free}</p>
+            <p className="mt-3 text-[13px] text-muted">{d.common.free}</p>
           </div>
         </aside>
       </section>
@@ -253,18 +236,14 @@ export function ReferencePage({ locale, refKey }: { locale: Locale; refKey: stri
         <FeatureGrid items={c.highlights} />
       </section>
 
-      <section className="container-x pb-24">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <section className="border-t border-line">
+        <div className="container-x flex flex-wrap items-end justify-between gap-6 pt-20 md:pt-28">
           <h2 className="h-section">{t.more}</h2>
           <ButtonLink href={href(locale, "references")} variant="ghost">
             {t.all}
           </ButtonLink>
         </div>
-        <div className="grid gap-5 md:grid-cols-3">
-          {others.map((o) => (
-            <ReferenceCard key={o.key} r={o} locale={locale} />
-          ))}
-        </div>
+        <WorkSection locale={locale} layout="grid" exclude={r.key} head={false} allLink={false} />
       </section>
       <CtaBand locale={locale} />
     </>
@@ -394,10 +373,10 @@ export function ThanksPage({ locale }: { locale: Locale }) {
         <p className="mt-6 max-w-xl text-[19px] leading-relaxed text-ink-soft">{d.thanks.text}</p>
 
         <h2 className="eyebrow mb-5 mt-14">{t.title}</h2>
-        <ol className="grid max-w-5xl gap-4 md:grid-cols-3">
+        <ol className="grid max-w-5xl gap-x-10 gap-y-8 md:grid-cols-3">
           {t.steps.map((s, n) => (
-            <li key={s.title} className="card p-6">
-              <span className="grid h-9 w-9 place-items-center rounded-full bg-bright-soft font-display text-[14px] font-semibold text-bright">{n + 1}</span>
+            <li key={s.title} className="border-t border-ink/15 pt-6">
+              <span className="font-display text-[15px] font-semibold tabular-nums text-bright">{String(n + 1).padStart(2, "0")}</span>
               <h3 className="mt-5 font-display text-[18px] font-semibold tracking-[-0.01em]">{s.title}</h3>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{s.text}</p>
             </li>
