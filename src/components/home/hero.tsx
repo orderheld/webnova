@@ -42,8 +42,8 @@ export function StudioHero({ locale }: { locale: Locale }) {
   const desk = shots("gyan-hair-salon");
   const mob = shots("winterpost");
   return (
-    <section aria-labelledby="home-h1" className="stage-night bg-noise relative isolate overflow-hidden text-white">
-      <div className="container-x grid items-center gap-14 pb-20 pt-24 md:pt-36 lg:grid-cols-12 lg:gap-10 lg:pb-28 lg:pt-40">
+    <section aria-labelledby="home-h1" className="stage-night bg-noise relative isolate -mt-20 overflow-hidden text-white sm:-mt-[84px] lg:-mt-[88px]">
+      <div className="container-x grid items-center gap-14 pb-20 pt-[8.5rem] md:pt-44 lg:grid-cols-12 lg:gap-10 lg:pb-28 lg:pt-48">
         <div className="lg:col-span-6 xl:col-span-6">
           <p className="hero-in text-[13px] font-medium uppercase tracking-[0.16em] text-accent-light [--d:0ms]">{c.eyebrow}</p>
           <h1 id="home-h1" className="display-xl hero-in mt-4 sm:mt-6 text-balance [--d:80ms]">
